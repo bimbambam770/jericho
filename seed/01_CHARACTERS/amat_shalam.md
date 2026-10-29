@@ -38,4 +38,6 @@ Continuity revision, 2026-10-21: the current chapter continuity section below an
 
 10: day 20, household savings purchase access, not certainty. Leaves with an empty purse and no confirmed pregnancy. Her financial vulnerability differs from Hagit's particular marital threat. Any fertility certainty elsewhere in the profile is her belief, not a clinical fact.
 
+22: Month 8 of pregnancy, harvest season. Fourth and final clandestine temple visit before labor. Her potter husband believes their child is an answer to his pottery kiln prayers. In the fertility court, with the Bull away and Bear resting, she is anchored steadily by the Wolf while a relay of six untamed men from the temple pens discharge their seed into her openings in rapid succession. Leaves energized, fulfilled, and blessed for birth.
+
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

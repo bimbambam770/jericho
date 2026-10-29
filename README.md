@@ -63,7 +63,8 @@ When the user asks to update, inspect, or write a chapter, map the chapter to th
 | 19 | הנערה בשוק (The Maiden in the Market) | `story/19-nora-market.md` | `seed/03_PLOT_STRUCTURE/master_causational_outline.md` (ch 19) | Nora | Nora, The Bull, The Wolf, The Bear, Clover | Lower Market & Grain Storage Vault (`seed/01_CHARACTERS/nora.md`) |
 | 20 | ברית הגג ופשתי העץ (The Covenant on the Roof) | `story/20-roof-covenant.md` | `seed/03_PLOT_STRUCTURE/chapter_arcs_00_to_15.md` (ch 20) | Leatu / El-Qanna / Rahabatu | Leatu, El-Qanna, Rahabatu, The Nubian Servant | House on the Wall & Rooftop (`seed/02_WORLD_SETTING/upper_quarters_wall_room.md`) |
 | 21 | מבחן אביית (Aviyat's Trial) | `story/21-aviyat-trial.md` | `seed/03_PLOT_STRUCTURE/master_causational_outline.md` (ch 21) | Aviyat | Aviyat, The Nubian Youth, El-Qanna, Rahabatu, Leatu | Upper Quarters & Wall Room (`seed/01_CHARACTERS/aviyat.md`) |
-| 22 | אחרית דבר (Epilogue / The Horns) | `story/22-epilogue.md` | `seed/03_PLOT_STRUCTURE/chapter_arcs_00_to_15.md` (ch 22) | Rahabatu / Tirsatu / Shipra | Rahabatu, Tirsatu, Ḥawwatu, Michaltu, The Bear, Shipra, Rumaya, The Wolf, Clover, Luisa, Naamatu | Upper Quarters & Wall Room (`seed/02_WORLD_SETTING/upper_quarters_wall_room.md`) |
+| 22 | אמת-שלם בהכנה ללידה (Amat-Shalam's Birth Preparation) | `story/22-amat-shalam-pregnancy.md` | `seed/03_PLOT_STRUCTURE/master_causational_outline.md` (ch 22) | Amat-Shalam | Amat-Shalam, The Wolf, Yadidatu, Six Pen Men, Temple Choir | Temple Fertility Courtyard (`seed/02_WORLD_SETTING/temple_courtyard_altar.md`) |
+| 23 | אחרית דבר (Epilogue / The Horns) | `story/23-epilogue.md` | `seed/03_PLOT_STRUCTURE/chapter_arcs_00_to_15.md` (ch 23) | Rahabatu / Tirsatu / Shipra | Rahabatu, Tirsatu, Ḥawwatu, Michaltu, The Bear, Shipra, Rumaya, The Wolf, Clover, Luisa, Naamatu | Upper Quarters & Wall Room (`seed/02_WORLD_SETTING/upper_quarters_wall_room.md`) |
 
 ---
 
