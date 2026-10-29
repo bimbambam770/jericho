@@ -1,0 +1,226 @@
+STORY REVIEW AGAINST THE CHARACTER AND SETTING BIBLE
+
+Scope
+
+This review covers the active files in story/, from 00-selection.md through 10-epilogue.md, against seed/01-lore-jericho.md, seed/00-engine-erotica-he.md, and the updated working bible in seed/02-bible-characters-settings.txt. The older reviews in seed/OLD were used only as cross-checks; outdated observations were not carried forward.
+
+This is an editorial diagnosis, not a rewrite. Notes are grouped by active story file, then by continuity between files and story-wide priorities.
+
+Overall assessment
+
+The story has a strong central image and a clear ceremonial frame: a selection night, a ten-day preparation period, the seven gates, the dawn aftermath, and the approaching Israelite force. The crescent-mark reveal and Terza learning to speak and set a limit are promising emotional threads. The temple’s sensory world is also distinctive.
+
+The draft is not yet fully aligned with its own bible. The most important work is to settle the coercion and consent frame, correct a handful of physical and chronological contradictions, and integrate the new character histories into the chapters where they affect present choices. Several chapters also repeat bodily and emotional effects long after those effects have been established.
+
+Highest-priority revisions
+
+1. Resolve the story’s consent frame. The bible says all participants are adults, distinguishes role-play from coercion, and forbids presenting captivity or inability to withdraw as inherently erotic, healing, or romantic. The active plot makes the chosen men purchased captives who remain temple property. The ritual and several later encounters give them little or no ability to refuse. The narrative nevertheless often describes their coercion as mutual pleasure, surrender, or liberation. Either change the premise so the men can refuse and leave under clear prior agreements, or keep their captive status and narrate the violations and consequences as coercion. A woman’s desire does not by itself make a captive man’s participation consensual.
+
+2. Make the adult status and presentation of every sexual participant unmistakable. The bible sets a minimum age of 18 and says petite stature must not be framed as childlike or adolescent. Replace youth-coded erotic address and narration, especially references such as “child of snow,” “girl,” and “young maiden,” with adult descriptions and names. Keep small stature as a physical trait where relevant.
+
+3. Correct the physical-state break between Chapter 5 and Chapter 6. Chapter 5 ends with the priestesses releasing Rahab’s wrist restraints and removing her blindfold. Chapter 6 opens with her still restrained, then treats the moment when she sees again as new. Choose one release point and make Chapter 6 begin from that exact state.
+
+4. Correct the time order between Chapters 9 and 10. Chapter 9 opens at noon after the ritual night; Chapter 10 opens at dawn after that same night. Move Chapter 10 before Chapter 9, or explicitly move its events to the next dawn and revise references to “the morning” and the order of the cell scenes.
+
+5. Bring the revised character canon into the active chapters: Rahab’s climb from captured servant to high priestess; her limited memory of her northern language; Terza’s abduction and fragmented childhood memories; the Wolf’s scheme to lure more temple women; the Bull’s lost family and drive to dominate; the Bear’s protective nature and bond with Shifra; Naama’s lost sexual and public authority; and Michaela’s experience of exploitation. These facts should change a decision, perception, or relationship, rather than appear as a list of background facts.
+
+Notes by chapter
+
+00-selection.md — Selection
+
+What works: The opening establishes Jericho’s fear, the temple’s ritual economy, Rahab’s authority, and the Israelite threat in a vivid space. The selection tests also support the bible’s combination of strength, endurance, and deliberate choice.
+
+What to change:
+
+- Reconcile the number of captives. The opening presents twenty men, says six will remain for examination, later describes more than six candidates, and then says six finalists remain. Chapter 1 says roughly half are rejected and sold before the three are selected. State one clear sequence: initial group, approximate number sold, number tested, and number chosen.
+- Seed Rahab’s history through brief present-tense memories or habits. Her rise from a captured, purchased servant to high priestess, and her use of her body to gain influence, are now mostly absent until the ending. The reader should see the cost and intelligence behind that ascent before the ritual reaches its aftermath.
+- Seed Terza’s missing childhood memories and her fear that advancement will require her to use her body. At present she is mainly shy and physically intimidated. The bible gives her a more interesting conflict: she wants sexual freedom while fearing institutional pressure.
+- The captives’ conversation treats the Israelite advance as a genuine existential threat, while the canon says Jericho’s people do not fully believe the city will fall. Keep the rumor and the anxious minority, but distinguish them from the broader public’s skepticism.
+- Establish the adults’ ages clearly before sexualized description. Do not use youth-coded erotic labels for Terza or other small-bodied characters.
+- Decide whether the story’s viewpoint permits the opening’s broad narrator and several captive perspectives. The bible requires one close consciousness per paragraph. Mark the moves into Rahab’s perspective, or revise the opening around a defined point of view.
+
+01-preparation.md — Preparation
+
+What works: The three days in the cells followed by seven days at the courtyard posts provide a concrete preparation period. Shifra and Luisa are introduced early enough to support their later appearances.
+
+What to change:
+
+- Make the timeline explicit and count it consistently. The chapter describes three days in cells and seven days restrained, then calls the ritual “ten days after” selection. The canon places the selection on the first day and the main ritual on the tenth night. State the calendar day and whether the first night is counted, so “ten days” cannot mean two different intervals.
+- The men are chained, denied ordinary movement, and subjected to sexualized bathing and forced feeding. The narration frames this as arousing conditioning. That conflicts with the bible’s distinction between consensual role-play and captivity. Either give them a genuine ability to refuse or make the abuse and its effects legible without calling it willing surrender.
+- Terza is called “snow child” and similar youth-coded names in a sexual setting. Replace them with adult language. Her small body can remain part of the contrast without suggesting adolescence.
+- Shifra’s actions toward the captives are forceful, including physically directing the Bull and compelling contact. Later the Bear’s only experience of freedom is with Shifra, who has captured his heart and sexuality. Add the transition that makes this bond credible, and show what the Bear can choose. Her later affection does not erase earlier coercion.
+- The chapter gives Shifra the role of senior temple wet nurse, a fact not yet in the bible. Confirm it there or simplify the role. Also distinguish her private bond with the Bear from her work under temple authority.
+- The chapter says Terza was redeemed from the far north, while the bible says she was abducted as a child and has fragmented memories. Clarify whether “redeemed” means purchased, ransomed, or rescued, and keep the same account throughout.
+- Naama’s resentment is present, but her specific loss—the right to choose adult men and exercise public sexual authority—is not. Seed the real wound under her plan to displace Rahab.
+
+02-bilberry-heat.md — Mandrake Heat
+
+What works: The gate is shut after a report of smoke in the east, and Rahab chooses to continue the ritual. This makes the external threat affect an on-page decision. Dikla is introduced before her later contact with the Bull, which is useful continuity.
+
+What to change:
+
+- The chapter presents the mandrake and aromatic mixture as objectively erasing inhibition and producing a precise physical state. The bible says no one knows whether the ritual or substances have supernatural effects. Keep the effects inside a character’s perception or belief, and leave room for ordinary causes such as heat, fear, expectation, and exhaustion.
+- The men are drugged, restrained, and ordered into sexual acts. Under the bible, this is coercion, not consensual role-play. Make the narrative stance match that fact.
+- The chapter’s crowd is described as sharing one anticipation and response. The bible says Jericho’s women are not a single-minded group. Give the singers and participants distinct reasons to be present; reserve shared desire for characters who actually choose to participate.
+- Rahab chooses a strong man for private service. This is the unnamed servant later seen moving through the temple. State the privilege clearly: he has limited movement as her servant, but remains an enslaved person and can still face punishment or restriction.
+- Continue the selection criteria into the scene: Rahab chooses strength, endurance, above-average size, and abundant semen, as well as distinctive temperaments. The test currently foregrounds performance but less clearly connects it to her deliberate plan.
+- Track the bowl: the Bull and Wolf ejaculate into it, while the Bear refuses. This must remain true in later references to stored semen and endurance.
+
+03-seven-gates.md — The Seven Gates
+
+What works: Each gate changes the physical arrangement or who controls it; the Wolf’s attempt to exploit a blind spot has a useful setup-and-payoff with Rahab’s correction. The water pause is a good shift in pace.
+
+What to change:
+
+- Give the three men different motives beyond their animal titles. The Bull’s family loss and need to dominate, the Wolf’s adaptive deceit, and the Bear’s wish to protect innocents should shape specific choices in the gates. At present the men are mainly differentiated by body type and pace.
+- Check the Wolf’s bodily continuity after the bowl in Chapter 2 and the repeated later scenes. Mark recovery time or reduce repeated releases where the same night otherwise feels physically impossible.
+- The title’s seven-stage structure is clear, but several gates repeat the same cycle of penetration, intense bodily reaction, cry, pause, and renewed intensity. Preserve a distinct dramatic function for each gate; cut repeated reactions that do not change power, tactic, or cost.
+- Make sure acts involving captive men remain clearly coercive unless the story establishes prior consent and a meaningful stop mechanism. Being aroused or physically responsive does not establish agreement.
+- Keep the timing of the sand clocks, water clocks, and drum in one consistent system. The chapter uses a sand clock; other supporting material mentions water clocks.
+- As Rahab loses strength, retain her decision-making and authority where the text intends to preserve them. Physical collapse must not silently authorize every subsequent act.
+
+04-thirst.md — The Barren Women’s Thirst
+
+What works: This chapter opens the ritual from the women’s side and gives Haggit a specific grief. Dikla’s attraction to the Bull is introduced as a restrained request rather than an immediate boundary crossing.
+
+What to change:
+
+- The chapter is brief compared with the emotional work it carries. Give Haggit and Dikla one concrete action or choice each, then let the ritual move forward. Avoid making the entire women’s circle one collective, unquestioning hunger.
+- Dikla asks the Bull to remember her after the restraints are removed; he says he will ask her again. Pay off that promise or remove the implication of a future encounter. The later scene can honour her boundary and show her deciding whether to approach him.
+- The Bear is explicitly the only one who still holds the full week’s stored semen. Keep that distinction from Chapter 2 through the later release scenes.
+- Haggit’s belief in fertility should remain a belief and hope, not an established biological result. The epilogue correctly shows that she has not conceived; keep that limit clear.
+- The story describes women collecting and applying semen as though it is certainly blessed and effective. Attribute the certainty to participants’ faith rather than to an omniscient narrator, consistent with the world’s unresolved supernatural status.
+
+05-cinnamon-oil.md — Cinnamon Oil
+
+What works: Naama escalates the ritual in a way that exposes her rivalry with Rahab. Shulamit’s old grievance has a concrete public origin, and the hundred-shekel offer is a strong disruptive event.
+
+What to change:
+
+- This is the sharpest consent conflict in the central ritual. Naama orders a new sexual act, has Rahab restrained at wrists and ankles, blindfolds her, and changes the ritual rules. Rahab’s desire and religious commitment are suggested, but she has not agreed to this specific escalation or been given a way to stop it. Establish her prior agreement and exact limits if this is intended as role-play. If it is retaliation or coercion, do not describe the violation as inherently purifying or liberating.
+- Shulamit’s payment intensifies the men’s coercion. The story needs to recognize that the men cannot freely accept or refuse the offer while held as property.
+- Connect Naama’s action to her stated motive. She wants Rahab expelled and misses the public authority to choose attractive adult men. At present her resentment is evident, but the distinctive loss behind it remains unstated.
+- Dikla appears at the final release, pressed to the Bull, without a clear movement from her place in the crowd onto the raised bed. Show how she gets there and what she asks or chooses.
+- The raised circular bed and its posts, chains, and cuffs are part of the canon. Establish them clearly in the staging rather than letting the bed, table, beams, and “altar” function as interchangeable surfaces.
+- The drum is brought up and used after it has been damaged in the preceding gates. Explain how Naama signals the rhythm now, or show the earlier damage being repaired. Do not let a broken drum silently return to working condition.
+- Chapter 5 ends after the priestesses release Rahab’s wrist restraints and remove the blindfold. Chapter 6 must not restore either restraint without showing it being reapplied.
+
+06-muscle-collapse.md — Muscle Collapse
+
+What works: Terza’s discovery of the matching crescent mark now has an immediate emotional beat, and the chapter gives her practical care for Rahab. Michaela’s grounding advice fits her mentor role.
+
+What to change:
+
+- Fix the opening continuity with Chapter 5: Rahab is again chained and apparently still blindfolded. Carry forward the state at the actual end of Chapter 5, or move the release to the beginning of Chapter 6 and remove it from Chapter 5.
+- The Bear has already released his stored load in Chapter 4 and later becomes exhausted. Keep the physical state consistent when Chapter 6 describes what he has or has not released.
+- The movement from collapse back into further sexual activity is abrupt. Show who raises Rahab, who can still move, how restraints change, and why the men resume. Do not compress the interval into a single assertion that the night continues.
+- The scene where Terza carries the exhausted Rahab to the bath is a good place to seed her fear of being required to use her body to rise in the temple. The current focus is on shyness and posture; add the institutional concern that defines her bible.
+- Michaela’s mentorship is present, but the reason she became a mentor is not. A small sign of her own history of exploitation would make her care more specific without turning it into an explanatory speech.
+- The crescent discovery is strong, but it should be prepared by the memory fragments in Terza’s bible. At present the mark is a clue with no earlier emotional association.
+
+07-taming-the-wolf.md — Taming the Wolf
+
+What works: The chapter gives Terza a clear first boundary and shows her stating conditions before choosing whether to continue. This is the strongest on-page consent negotiation in the current draft. Rumi’s interrupted first visit also establishes real fear rather than instant trust.
+
+What to change:
+
+- The Wolf is now canonically a predator who changes his lure for each temple woman and plans to trap more women by moving his two men. The chapter presents him as keeping his promise to Rumi and leaves her feeling unburdened and safe, without acknowledging that she does not know his broader scheme. Decide whether she discovers the deception, knowingly accepts a dangerous arrangement, or is manipulated. Her choice should be based on what she actually knows.
+- Rumi’s shift from an unwanted wrist grab and frightened escape to a long, enthusiastic encounter happens quickly. Add time, support, and choices between those states, and let the initial assault affect her trust. Do not make the first violation the device that proves she secretly wants the later encounter.
+- Rumi enters a space containing three captives, two other men, and watching prisoners. Make clear who is present, who is restrained, who can intervene, and how she could leave. Her consent to one person or one act cannot stand in for consent to all participants or the audience.
+- The same chapter contains three distinct arcs: Rumi’s first visit, Terza’s encounter with the Wolf and Michaela, and Rumi’s return and later encounter. Split the chapter or sharply compress the transitions. It is the longest active file at about 4,700 words, more than three times the length of several neighboring chapters.
+- Michaela tells Terza to set terms, gives her an exit, and then offers herself to the Wolf as Terza’s “reward.” This undermines Michaela’s careful mentor role and risks turning Terza’s lesson into a sexual bargain. Keep Michaela’s own choice separate from Terza’s achievement and state Michaela’s limits before the Wolf acts.
+- The later encounter between Michaela and the Wolf includes forceful acts after a verbal offer of a reward. Make her consent, scope, and ability to stop explicit. Her past exploitation should inform this scene, not be used to imply that she welcomes any force.
+- Use adult terms for Terza throughout. References to her as a girl or “child of the north” conflict with the bible’s adult-status and non-adolescent framing.
+- The unnamed servant blocks Rumi’s exit. His movement privileges are now canon, but the text should establish why he is there and what authority he has to restrain or release her. His earlier choice as Rahab’s private servant should be seeded before this scene.
+- The closing sense that Rumi and the captives are liberated conflicts with the later canon that the men remain temple property. If Rumi feels free, distinguish her emotional release from the men’s legal and physical captivity.
+
+08-secret-in-cell.md — Secret in the Cell
+
+What works: Luisa has a concrete history—captured in Hispania, freed by a local husband, mother of seven—and a clear reason to take a risk. Her meeting with Rumi on the stairs is an effective way to connect parallel experiences.
+
+What to change:
+
+- Luisa chooses to enter the Bull’s locked cell, but the Bull’s physical direction of her begins before he asks what she wants. Because he is captive and the scene relies on her desire, add a clear invitation and an easy way for either adult to stop. Her fear of punishment if discovered is not consent to what happens inside.
+- The Bull’s canon now includes a missing family and a drive to dominate. Neither affects his approach to Luisa. Let the contrast between his wish to dominate and his deliberate gentleness with her become a choice, not just a description.
+- The account of Luisa as a wife and mother is informative but arrives all at once. Seed her marriage and longing in Chapter 1, then let the cell scene reveal what has changed.
+- The new bible says the chosen men remain captives after the ritual. Keep this episode from implying that the Bull’s access to a private cell makes him free or gives him authority over other people.
+- Rumi and Luisa meet at dawn after separate cell scenes. Set the exact order and elapsed time so the clothes, marks, tools, and body states in both scenes agree.
+
+09-janines-claim.md — The Princess’s Claim
+
+What works: The chapter returns to a public setting, gives Rahab and Janine a direct contest over authority, and uses the unnamed servant’s point of view to connect the temple hierarchy to private desire.
+
+What to change:
+
+- The chronology is reversed by Chapter 10: this chapter opens at noon after the ritual, while Chapter 10 returns to the dawn after it. Move the epilogue earlier or relocate its events to a later morning.
+- The servant decides to follow Janine despite Rahab’s warning and a stated death penalty. This can fit his limited mobility, but make clear what is his desire, what is Janine’s pressure, and what he thinks the consequences will be. Her desire to possess him does not make his choice automatic.
+- The chapter opens with a four-line inspection block before the title. Keep it in a working draft if useful, but remove or relocate it if the story files are intended for readers; the rest of the chapters do not use the same visible format.
+- Janine’s new canon is that she wants this servant for herself and has unusually strong sexual appetite. The chapter shows appetite, but her later attention to twenty other men needs a clear purpose: pleasure, display, control, recruitment, or political provocation. Do not let a general appetite erase individual consent.
+- The twenty men in Janine’s eastern wing are not established in the bible. Identify whether they are her guards, hired men, prisoners, or temple property, and explain how they came to the wing. Keep this group distinct from the three Amalekites and their quarters.
+- The servant’s original selection by Rahab and his limited movement need to be stated in the story before Janine takes him. Otherwise his freedom to walk out of the temple appears inconsistent with the captive population.
+- The new city map places Janine’s harem in a separate eastern temple wing near the upper residence. Use that route consistently when the servant leaves the courtyard and when Rahab later looks for him.
+- The inspection names the servant as the sole viewpoint. Preserve that limit throughout the chapter; avoid asserting Janine’s private motives as facts unless he observes evidence or the viewpoint changes.
+
+10-epilogue.md — Dawn Blessing
+
+What works: Several long-running characters reappear, the crescent reveal gives Rahab and Terza a shared tribal history, and smoke and horns carry the Israelite threat into the ending.
+
+What to change:
+
+- Fix its placement relative to Chapter 9. The current dawn follows scenes that Chapter 9 dates to noon.
+- The epilogue calls the men’s situation freedom or release in the Wolf and Rumi passage, while the canon says they remain captives and property of the temple, though with increased privileges. Replace claims of liberation with the specific privilege or emotional feeling intended. Their status cannot change implicitly.
+- The Bear and Shifra’s reunion is emotionally important under the updated bible: only with her does he feel truly free, and he tries not to hurt her. The opening preparation chapter depicts Shifra compelling contact while he is chained. Either establish a later, freely chosen bond and its history, or revise the early scene so it does not contradict their eventual trust.
+- The Bear’s motive to protect innocents is absent from the ending. Give him one protective choice or reaction that shows this quality without changing the fact that he remains in custody.
+- Terza and Rahab explicitly identify a shared northern tribe, not a family relationship. Keep that distinction clear. The epilogue’s reference to “the Britons” and the isles and mists adds a specific ethnic and geographic history not yet in the bible. Confirm it as canon and explain how this northern people reached Canaan, or remove the specific label.
+- Rahab’s memory of her childhood language is limited, and the shared mark evokes closeness and warmth. The current conversation gives a full history in a long speech. Let her recall only what she can plausibly remember, and allow the body language between them to carry some of the recognition.
+- The final sentence states that Jericho’s destruction is inevitable. The canon says residents do not fully believe the threat, while they have complete faith in the ritual. Keep the threat real for the reader, but present certainty as a character’s fear, belief, or dramatic irony rather than a consensus among the people.
+- Haggit’s prayer remains a hope, not evidence of pregnancy. Preserve this ambiguity.
+- The final scenes in three cells need a clear status and consent frame. The men have gained privileges but remain captives. Do not label the situation liberation unless the text shows actual release.
+
+Continuity between chapters
+
+00 to 01: Align the head-of-month selection, the roughly half sold, the six-person test group, and the three chosen men. State the exact calendar day of the ritual, then ensure the three days in cells and seven days at the posts fit that date.
+
+01 to 02: Preserve the three men’s restraint and the bodily effects of the preparation. The women’s bathing and grooming must not be presented as the captives’ consent. The private servant’s special status should begin when Rahab chooses him.
+
+02 to 03: Carry the bowl state forward: the Bull and Wolf have released into it; the Bear has not. Keep the drum, restraints, markings, and oil inventory in the same state as the night advances.
+
+03 to 04: The wrists are released at the sixth gate, but the genital restraints remain until Rahab removes them in Chapter 4. Keep that order. The Wolf’s punishment and later return to a blind spot should affect how he behaves.
+
+04 to 05: Dikla has asked the Bull to remember her and respects the boundary. Show her approach to the bed before she is present at the release. Rahab’s agreement to or refusal of Naama’s new act must be legible before the restraints and blindfold go on.
+
+05 to 06: The story releases Rahab’s wrists and removes the blindfold at the end of Chapter 5, then begins Chapter 6 with her still bound and unable to see. Reconcile this. Also track the broken drum, the hundred-shekel purse, the single coin, Rahab’s restraints, and the change from the bed to the bath.
+
+06 to 07: Chapter 6 reaches first light and carries Rahab to the bath. Chapter 7’s Rumi interlude says it is an hour before dawn. Put these events in chronological order or explicitly identify a flashback. Chapter 7 also needs a clear transition from Rahab’s aftermath to the captives’ quarters.
+
+07 to 08: Set when Rumi’s return, Terza’s scene, and Luisa’s visit occur relative to dawn. Keep the unnamed servant’s identity and mobility consistent. The Wolf’s plan to trap future temple women should cast a shadow over his promises to Rumi.
+
+08 to 09: Mark the hours between dawn and the noon opening. Carry Luisa’s and Rumi’s clothes, cleaning tools, injuries, and secret knowledge forward. Establish why the servant is available to Janine and what “limited freedom” permits.
+
+09 to 10: Correct the noon-to-dawn reversal. Keep Janine’s group, the servant, and the three captives’ location/status consistent across both files.
+
+Story-wide craft and canon notes
+
+Character arcs: The current story often identifies a character with a body description or animal title, then moves on. The bible gives more useful engines: Rahab’s climb and lost language; Terza’s memory and fear of institutional pressure; the Bull’s family grief and dominance; the Wolf’s adaptive predation; the Bear’s protective nature; Naama’s loss of public and sexual authority; Michaela’s experience of exploitation; and Shifra’s unique bond with the Bear. Put each into a choice that affects the plot.
+
+Setting: The proposed west-to-east layout is workable, but it needs consistent orientation on the page. Establish the temple’s raised position, the market’s relation to it, the western tavern, the eastern gate, palm groves, fords, and Jordan once. Inside the temple, keep the underground cells, central courtyard and raised round bed, black pillar and lioness statue, southern bathhouse, upper residence, and eastern harem in a stable arrangement. Distinguish the lioness statue in the courtyard from the image of Ashtoreth in the cellar niche.
+
+Objects and physical state: Use one name and material for the ritual bed and its posts; keep oak, cedar, and other woods from changing without reason. Track the drum’s damage, clock type, coin, bowls, chains, cuffs, blindfold, oils, clothing, and each man’s releases. The new bible already marks these as high-value continuity objects.
+
+Point of view and prose: The draft follows the body closely but frequently stacks several sensations, anatomical descriptions, metaphors, and interpretations into one paragraph. The bible asks for one close consciousness per paragraph, causal actions, varied bodily cues, and emotional change shown through action. Reduce repeated descriptions of trembling, breath, heat, pulse, muscles, and climax; select only the details that change the moment. Let voices differ by class, origin, and purpose rather than giving every character the same elevated ceremonial register.
+
+Ritual belief: Keep the characters’ faith absolute while leaving supernatural causation unresolved. Attribute claims about fertility, protection of the walls, and divine blessing to a speaker or ritual belief. Do not turn Haggit’s hope into a guaranteed pregnancy or the city’s destruction into something all residents already accept.
+
+Women as individuals: The bible says women who enter the ritual or cells are motivated by desire, but it also warns against giving every woman one shared mind. Give Dikla, Rumi, Luisa, Haggit, Shifra, Michaela, and the city women distinct motives, limits, and consequences. A sexual motive is not consent to every act, especially when a captive person cannot refuse.
+
+Suggested revision order
+
+1. Decide how the story handles captivity and consent, then revise the framing of Chapters 1 through 9 to match that decision.
+2. Fix Chapter 5 to Chapter 6 restraint and blindfold state; fix the Chapter 9 to Chapter 10 time reversal; align the selection counts and the first-month-to-tenth-night timeline.
+3. Make all sexual participants unmistakably adult and remove youth-coded erotic wording.
+4. Seed the revised character histories and motives where they alter present action, especially Terza, Rahab, Michaela, the Wolf, the Bear, and Naama.
+5. Establish the temple and city map in action and keep the bed, drum, cells, harem, bath, and gates in stable positions.
+6. Split or compress Chapter 7, then reduce repetitive bodily detail and sharpen the shorter transition in Chapter 4.
+7. Do a final continuity pass over clothing, restraints, time of day, locations, bowls, coins, and the captives’ legal status.
+
+End of review

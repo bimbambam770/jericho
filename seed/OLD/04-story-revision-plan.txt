@@ -1,0 +1,161 @@
+STORY REVISION PLAN
+Based on Rule 00, the character and setting bible, and the story review
+
+Purpose
+
+This is an actionable plan for revising story/00-selection.md through story/10-epilogue.md. It does not itself change the story. The existing pre-revision copy is in seed/story-backup-before-revisions-2026-09-27.
+
+Editorial guardrails
+
+- Treat Rule 00 as the scene-level craft standard: clear focus and knowledge limits, causal actions, stable physical continuity, meaningful scene changes, distinct voices, and sensory detail that serves the moment.
+- Before line editing, resolve the consent/status contradiction: the three men are bought captives and remain temple property, while parts of the draft describe their participation as mutual or liberating. Pick a consistent story treatment. If they remain captives, do not imply that desire, arousal, submission, or later affection retroactively supplies consent. If the intended intimacy is consensual, establish credible prior agreement, boundaries, stop/renegotiation mechanisms, and actual freedom to decline; this requires changing their status and the institution, not merely adding a sentence.
+- Make every sexual participant clearly an adult. Retain petite stature if desired, but remove youth-coded erotic labels, comparisons, and framing. This plan follows the project’s adult-only and non-childlike-framing requirements where Rule 00’s age wording conflicts with them.
+- Do not turn captivity or a boundary violation into healing, romance, or liberation by narration alone. Track injury, fear, power, knowledge, and consequences.
+- Preserve the bible’s facts unless an explicit canon decision changes them: Rahab’s rise from captured servant to high priestess; Terza’s childhood abduction and fragmentary memories; the Wolf’s predatory plan; the Bull’s loss and wish to dominate; the Bear’s protectiveness and bond with Shifra; Naama’s lost authority; Michaela’s exploitation and mentor role; and the captives’ continued ownership with increased privileges.
+- Keep divine causation unresolved. Characters may believe the rite protects Jericho or brings fertility; narration should not certify those claims.
+
+Phase 0 — Decisions and story ledger (before chapter edits)
+
+1. Record the chosen captivity/consent model and its consequences for the three captives, the temple, and the women who approach them. Apply that model throughout, not only in intimate scenes.
+2. Confirm calendar arithmetic: selection at the start of the month, three days in the cells, seven days at the posts, and the ritual on the tenth night. Put dates or clear elapsed-time markers in a small continuity ledger.
+3. Fix the candidate counts once: initial captives, those sold or rejected, the six tested, the finalists, and the three selected. Use the same numbers in Chapters 00 and 01.
+4. Create a one-page story ledger for each chapter: date/time, viewpoint, location, participants, each person’s knowledge, clothing/injuries/restraints, active objects, and end state. Carry each chapter’s end state into the next chapter’s opening.
+5. Lock the geography: Jericho orientation and relation to the Jordan/fords; temple elevation and market; courtyard, round raised bed, cellar cells, bathhouse, upper residence, eastern harem, gates, and routes between them. Use the same directions and names throughout.
+6. Lock high-value props and status: bed and posts/material, drum and damage, restraints/blindfolds, oils, bowls, purse/coin, cleaning tools, clothes, and the men’s custody/privileges.
+
+Phase 1 — Chapter-by-chapter revision targets
+
+00-selection.md — Selection
+
+- Clarify the selection sequence and exact counts; reconcile it with Chapter 01.
+- Establish the date and what remains before the tenth-night rite.
+- Keep the Israelite advance as a real threat, but show that many residents doubt Jericho will fall; do not make citywide certainty the default.
+- Seed Rahab’s history through a present choice or practiced habit that hints at how she rose from captive service and what that cost her.
+- Give Terza an adult presentation and a restrained first hint of abducted childhood/fragmented memory, without explaining the crescent revelation too early.
+- Define close viewpoint for each passage and separate any transitions.
+- Establish where the reader is in the temple and distinguish the courtyard lioness statue from the cellar shrine image.
+
+01-preparation.md — Preparation
+
+- Make the three-day cell period and seven-day post period add up cleanly to the ritual date.
+- Track all three men’s custody, restraints, health, food/water, and ability to communicate; grooming by the women is not evidence of the men’s agreement.
+- Show the unnamed servant’s initial status and when/how Rahab selects him for private service; state what “limited movement” permits.
+- Let one or two individual women’s motives surface through action rather than treating the group as a single voice.
+- Seed Shifra’s relationship with the Bear as a developing history, not an established intimacy that contradicts his restraints or later bond.
+- Remove adult-age ambiguity and youth-coded erotic descriptions.
+
+02-bilberry-heat.md — Bilberry Heat
+
+- Establish the ritual’s boundaries and power structure consistently with Phase 0 before any intimate action.
+- Keep the Bull and Wolf’s bowl state distinct from the Bear, who has not released his stored load at this point.
+- Track markings, oil, drum, restraints, who is present, and who can stop or interrupt what happens.
+- Narrow each passage to one focal character’s perceptions; give shifts visible scene breaks.
+- Attribute claims of blessing or fertility to a character or shared belief, not objective narration.
+
+03-seven-gates.md — Seven Gates
+
+- Keep the gate sequence legible in time and physical layout; identify who moves the drum, bowl, and participants.
+- Carry forward wrist restraints being released at the sixth gate while other restraints remain until their specified later release.
+- Make the Wolf’s punishment and return affect his behavior and others’ assessment of him.
+- Give Haggit and Dikla distinct actions/limits, rather than having all the women respond as one collective.
+- Pay off Dikla’s request that the Bull remember her, or remove the implied future promise.
+- Preserve the Bear’s not-yet-released state until the chapter where the ledger says it changes.
+
+04-thirst.md — Thirst
+
+- Clarify who is physically able to act and how Rahab removes restraints; do not skip contact or movement needed to stage the scene.
+- Preserve the Bear’s release and exhaustion state for all later chapters.
+- Let the brief chapter carry a clear decision or consequence for Rahab, not just transition between ritual beats.
+- Track the drum’s condition and any damage; do not restore a broken instrument without repair or an alternate signal.
+- Seed Naama’s loss of authority in the action that leads to her later retaliation.
+
+05-cinnamon-oil.md — Cinnamon Oil
+
+- This is the key consent and authority checkpoint. Make clear whether Naama’s escalation is agreed role-play or coercion. If coercion, preserve Rahab’s perspective and the violation’s effects; do not call it cleansing or liberation.
+- Account for Shulamit’s hundred-shekel offer and the men’s inability to freely accept/refuse while captives.
+- Connect Naama’s action to her specific history and motive: she wants Rahab removed and mourns losing public authority to choose desirable adult men.
+- Stage Dikla’s route onto the bed and her explicit choice before she is present with the Bull.
+- Use one stable term/material for the round bed and its posts, chains, and cuffs; distinguish it from tables/altars.
+- Reconcile the drum’s damaged condition with how the rhythm continues.
+- Record the chapter’s final state precisely: Rahab’s wrists are released and the blindfold removed at the end in the current draft. Chapter 06 must begin from that state unless this ending is changed.
+
+06-muscle-collapse.md — Muscle Collapse
+
+- Begin from Chapter 05’s recorded state; do not silently reapply restraints or blindfold.
+- Keep the Bear’s release/exhaustion state aligned with Chapter 04 and the chapter ledger.
+- Stage the collapse, who can move, any renewed interaction, transport, and bath transition as a sequence with causes, not a compressed reset.
+- Let Terza’s fear of being pressured to use her body affect a concrete choice or thought.
+- Make Michaela’s mentor guidance specific to her history of exploitation, without suggesting that her past makes her welcome force.
+- Seed Terza’s memory fragments before or around the crescent discovery so the mark resonates; keep the shared tribal origin distinct from kinship.
+
+07-taming-the-wolf.md — Taming the Wolf
+
+- Resolve what Rumi knows about the Wolf’s plan to lure more temple women. Her decisions must be based on her actual information; show discovery, knowingly dangerous consent, or manipulation and consequences.
+- Slow the transition from his initial unwanted wrist-grab to any later trust. Do not use the violation as proof that she secretly wanted it.
+- Map everyone present in the quarters and establish who can leave, intervene, or refuse; one person’s agreement cannot cover other participants or witnesses.
+- Split the file into its distinct scene arcs (Rumi’s first visit; Terza/Wolf/Michaela; Rumi’s return) or compress them into a clearly signposted structure.
+- Keep Michaela’s choice independent of Terza’s “reward”; establish her own terms and stop option before action.
+- Identify the unnamed servant, his authority, and why he is present; make his limited mobility and choices legible.
+- Replace any claim that the men are liberated with the exact new privilege or Rumi’s own feeling, while preserving their captive status.
+- Use adult language for Terza throughout.
+
+08-secret-in-cell.md — Secret in the Cell
+
+- Establish a mutual invitation, scope, and an easy stop/exit before the Bull directs Luisa physically; her fear of discovery is not consent.
+- Turn the Bull’s wish to dominate into a visible choice when he decides how to treat Luisa; seed his missing family without an explanatory dump.
+- Seed Luisa’s former marriage and motherhood earlier, then reveal what matters now through her choices.
+- Do not imply that possession of a cell makes the Bull free or gives him authority over other captives.
+- Set exact order relative to Chapter 07 and dawn; reconcile clothing, marks, tools, injuries, and cleanup.
+
+09-janines-claim.md — The Princess’s Claim
+
+- Correct the timeline: this chapter currently opens at noon, while Chapter 10 opens at dawn after the same ritual night. Choose and state a coherent sequence; revise scene references, not just chapter order.
+- Clarify why the servant follows Janine despite Rahab’s warning, what pressure he experiences, what he wants, and what he believes the consequences are.
+- Remove the visible inspection block from reader-facing story text, or make the format consistent only if it is intentionally part of the book.
+- Clarify Janine’s purpose in attending to the twenty men (pleasure, display, control, recruitment, or provocation) and their identity/status/origin.
+- Establish the servant’s original selection by Rahab and the limits of his freedom before this chapter.
+- Keep the route to the eastern harem and the chapter within the servant’s observable knowledge; do not state Janine’s private motives as fact without evidence.
+
+10-epilogue.md — Dawn Blessing
+
+- Reorder or retime against Chapter 09 and identify the actual dawn in the ledger.
+- Replace “freedom/release” for the men with the canonically accurate privileges, unless this chapter depicts a real legal and physical release.
+- Resolve the Bear/Shifra bond across Chapters 01 and 10: make it a freely developing relationship or revise the early encounter that conflicts with it.
+- Give the Bear a protective action that reflects his character while preserving his custody.
+- Keep Rahab and Terza’s shared northern tribe distinct from family; retain only the geography and people names established in canon.
+- Make Rahab’s language memory limited and fragmentary; let recognition be carried partly by gesture and present action.
+- Keep Haggit’s pregnancy a hope, not a confirmed effect; preserve unresolved supernatural causation.
+- Frame certainty of Jericho’s destruction as a particular character’s belief/fear or dramatic irony, not universal civic knowledge.
+- Close with the men’s actual status and boundaries clear; keep the threat and emotional change alive without claiming a resolution the plot has not earned.
+
+Phase 2 — Whole-story Rule 00 passes
+
+After the chapter edits, run these separate passes in order:
+
+1. Consent/status pass: for every intimate scene record participants, adult status, custody/power, each person's agreement or refusal, boundaries, ability to stop, knowledge, and consequences. If a scene is coercive, ensure narration does not relabel it as mutual or healing.
+2. Physical continuity pass: compare every chapter ending to the next opening for body position, fatigue/injury, clothes, restraints/blindfold, objects, location, and elapsed time.
+3. Viewpoint pass: name the focal character per scene, limit claims to what they can know, and mark viewpoint transitions.
+4. Causality and arc pass: verify each major action has motive, obstacle, response, and consequence; make canon history alter current choices rather than appear as biography.
+5. Setting and prop pass: verify city/temple orientation and named objects against the ledger.
+6. Prose pass: reduce repeated bodily cues and stacked metaphors, vary dialogue voices and sentence rhythm, keep sensory detail selective, and make each scene end in a change, decision, discovery, interruption, consequence, or unresolved pressure.
+7. Reader-facing format pass: remove work-only inspection notes; apply the project’s single-marker typography rules and check speech/thought delimiters and punctuation against the project instructions.
+
+Suggested edit order
+
+1. Complete Phase 0 and settle the consent/status model.
+2. Correct structural chronology and the ledger across Chapters 00–10.
+3. Revise the highest-impact consent/status scenes: 05, 07, 08, 09, and 10, then align 00–04 to the chosen model.
+4. Integrate character histories and setting continuity chapter by chapter.
+5. Run the seven whole-story passes.
+6. Compare revised story/ against the untouched backup and keep the final change set reviewable.
+
+Completion criteria
+
+- No unresolved contradiction in consent, custody, timeline, physical state, viewpoint, or setting map.
+- Every sexual participant is unmistakably an adult, without youth-coded erotic framing.
+- The character bible changes on-page decisions and consequences.
+- Rule 00’s priorities are visible in the finished scenes: safety/consent and continuity first, then fact and viewpoint, then style.
+- Ritual beliefs remain meaningful without the narrator confirming supernatural outcomes.
+- The reader-facing files contain story text rather than inconsistent drafting artifacts.
+
+End of plan

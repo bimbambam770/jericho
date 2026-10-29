@@ -1,0 +1,20 @@
+# Python / OS
+__pycache__/
+*.pyc
+*.swp
+.DS_Store
+bin/.wp_token.json
+
+# Images & Visual References (Tracked locally on disk, ignored by Git to save space)
+images/
+ref/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.svg
+
+# Binary Build Outputs (Generated automatically by bin/release.sh)
+*.docx
+*.pdf
