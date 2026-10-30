@@ -333,6 +333,101 @@ def publish_all_and_build_index(clean_slate=False):
     print("\nAll chapters and Main Index Page published successfully!")
 
 
+def update_master_toc_page():
+    """Builds and updates the dedicated Master Table of Contents Page (Page ID 441) with cover art and descriptions."""
+    if not os.path.exists(POSTS_CACHE_FILE):
+        sys.exit(f"Posts cache not found at {POSTS_CACHE_FILE}")
+
+    with open(POSTS_CACHE_FILE, "r", encoding="utf-8") as f:
+        chapters = json.load(f)
+
+    descriptions = {
+        0: 'בחירת שלושת השבויים החסונים – השור, הזאב והדוב – במרתפי המקדש לקראת שילוש הבשר.',
+        1: 'טיהור, הזנה ורחצה של השבויים בחצר עשתורת; חלוקת תפקידי הכוהנות וההכנות לפולחן.',
+        2: 'חישול גופה של רחב בשיקוי הדודאים האדום, התעוררות החום הסומאטי והצבת הגברים.',
+        3: 'חניכת שבעת השערים של רחב מול שלושת השבויים על בימת המזבח בליל ירח מלא.',
+        4: 'צימאון העקרות של הגברים, התפרצות התאווה וההשתחררות מכבלי האיפוק הפולחני.',
+        5: 'משיחת שמן שרף אלה טהור, תופי הלוויה והעמקת מגע הבשר מול קהל הכוהנות.',
+        6: 'קריסת שרירים באגן ובגפיים, טבילה באמבט הטיהור וחשיפת הקעקוע המקודש.',
+        7: 'אילוף הזאב בחדרי המרתף בידי רומיה ותרצת, והכנעת היצר החייתי.',
+        8: 'סוד כמוס הנחשף בתאי המרתף האפלים בין לואיזה, השור והמתחרה קלובר.',
+        9: 'השכנה מירבת נוקמת את כבודה האבוד בשרשרת אספקה ושבויים סודית.',
+        10: 'אשמורת הפריון של אמת-שלם בחצר הנפרדת בליווי שירת מקהלת עשתורת.',
+        11: 'תביעת הנסיכה גנת בארמון ההרמון המזרחי והמאבק על בכורת הזכרים.',
+        12: 'פיתויי הבשמים המפתים של שדמת-מטר בסמטאות השוק ובחדרים הנסתרים.',
+        13: 'תחרות זכרים סוערת ומבחן כוח פיזי ותאוותני סביב בור המים בחצר.',
+        14: 'סודות מאהבת מסתורית מאוגרית ומפגש אינטימי הרחק מעין רואים.',
+        15: 'יובל שנים מול הדוב – פנינת-דניאל מול כוחו הפראי של השבוי הוותיק.',
+        16: 'הדגמת מית מול ארבעת השבויים הפלשתים בשיא עונת הפולחן.',
+        17: 'נקת-עזת מארגנת תחרות תאווה וכוח בין ארבעת השבויים בביתן השיירות.',
+        18: 'בדיקת חוות בת-אדם – ביקורת סומאטית קפדנית של גופי השבויים במרתפים.',
+        19: 'נורה הנערה הצעירה בשוק התחתון ומבחן הבגרות במחסני התבואה.',
+        20: 'ברית הגג ופשתי העץ – המפגש הגורלי בבית על החומה מול שליחי ישראל.',
+        21: 'מבחן אביית בחדרי החומה העליונים – סערת גילוי, עירום ונאמנות.',
+        22: 'אמת-שלם בהכנה ללידה – סבב פולחני עמוק בחודש השמיני להריונה.',
+        23: 'הירידה אל המכלאה – ידידת ומילכו נלכדות בסערת עשרים השבויים ומגלות תשוקה נשית.',
+        24: 'אחרית דבר – שקיעת הבשר ביריחו, קריסת החומות לקול השופרות וברית חוט השני.'
+    }
+
+    cover_img = "https://bimbambam770.wordpress.com/wp-content/uploads/2026/10/ch00-0001-jericho-aerial-2.webp"
+
+    toc_html = f'''<div class="story-toc-container" dir="rtl" style="font-family: 'David', 'Times New Roman', serif; line-height: 1.8; text-align: right; max-width: 860px; margin: 0 auto; padding: 25px 20px;">
+
+<div style="text-align: center; margin-bottom: 35px;">
+  <div style="margin-bottom: 25px;">
+    <img src="{cover_img}" alt="שילוש הבשר - יריחו" style="max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 6px 18px rgba(0,0,0,0.15); max-height: 420px; object-fit: cover; width: 100%;" />
+  </div>
+  <h1 style="font-size: 2.3rem; color: #6b0f1a; margin-bottom: 6px; font-weight: bold; letter-spacing: -0.5px;">שילוש הבשר</h1>
+  <p style="font-size: 1.25rem; color: #4a4a4a; margin-top: 0; font-weight: 500;">סודות כנען ונפילת יריחו | ליל עשתורת</p>
+  <div style="width: 140px; height: 3px; background-color: #8b0000; margin: 18px auto;"></div>
+  <p style="font-size: 1.12rem; color: #444; max-width: 700px; margin: 0 auto; line-height: 1.7;">
+    ברוכים הבאים לרומן ההיסטורי-פולחני של יריחו הכנענית ערב נפילתה (כ-1350 לפנה״ס). עלילת הבשר, התאווה, סודות הכוהנות וההישרדות מול חומות העיר הניצבות מול מחנה ישראל.
+  </p>
+  <p style="font-size: 1.05rem; color: #7a151b; font-weight: bold; margin-top: 15px;">
+    להלן ריכוז כל 25 פרקי היצירה לפי סדר הקריאה הכרונולוגי המלא:
+  </p>
+</div>
+
+<div class="story-chapter-list" style="background: #faf7f2; border: 1px solid #e2d9cd; border-radius: 10px; padding: 30px 35px; box-shadow: 0 4px 16px rgba(0,0,0,0.05);">
+  <ol style="font-size: 1.15rem; line-height: 2.2; margin: 0; padding-right: 25px;">
+'''
+
+    for ch in chapters:
+        num = ch['num']
+        desc = descriptions.get(num, '')
+        toc_html += f'''    <li style="border-bottom: 1px dashed #ded4c5; padding: 12px 0;">
+      <div style="font-size: 1.18rem;">
+        <a href="{ch['url']}" style="text-decoration: none; font-weight: bold; color: #7a151b; transition: color 0.2s;">{ch['title']}</a>
+      </div>
+      <div style="font-size: 0.98rem; color: #555; line-height: 1.5; margin-top: 4px;">{desc}</div>
+    </li>
+'''
+
+    toc_html += '''  </ol>
+</div>
+
+<div style="text-align: center; margin-top: 45px; color: #777; font-size: 0.95rem; border-top: 1px solid #eee; padding-top: 25px;">
+  <p style="margin-bottom: 6px; font-weight: 500;">יריחו הכנענית — כ-1350 לפנה״ס</p>
+  <p style="margin: 0; color: #999;">כל הזכויות שמורות. מיועד לקריאה מגיל 18 ומעלה בלבד.</p>
+</div>
+
+</div>'''
+
+    index_title = "שילוש הבשר – תוכן העניינים וכל הפרקים לפי הסדר"
+    # Find page ID from existing pages or default to 441
+    res = create_or_update_post(index_title, toc_html, status="publish", post_type="page", post_id=441)
+    
+    # Ensure static front page is configured
+    try:
+        settings_url = f"https://public-api.wordpress.com/wp/v2/sites/{SITE_DOMAIN}/settings"
+        SESSION.post(settings_url, headers=get_headers(), json={"page_on_front": 441, "show_on_front": "page"}, timeout=10)
+        print("Static front page verified: page_on_front=441, show_on_front=page")
+    except Exception as e:
+        print(f"Warning: could not verify front page settings: {e}")
+
+    return res
+
+
 def update_single_chapter(ch_num, status="publish"):
     """Updates a single chapter post directly on WordPress using its cached post ID."""
     posts_map = {}
@@ -369,10 +464,13 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Master Jericho Publisher")
     parser.add_argument("--clean", action="store_true", help="Delete existing posts first to start fresh")
     parser.add_argument("--chapter", type=int, help="Update a specific chapter number (e.g. --chapter 19)")
+    parser.add_argument("--toc", action="store_true", help="Update only the Master Table of Contents Page")
     parser.add_argument("--status", default="publish", choices=["publish", "draft"], help="Post status")
     args = parser.parse_args()
 
     if args.chapter is not None:
         update_single_chapter(args.chapter, status=args.status)
+    elif args.toc:
+        update_master_toc_page()
     else:
         publish_all_and_build_index(clean_slate=args.clean)
