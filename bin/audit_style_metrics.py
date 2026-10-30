@@ -95,6 +95,27 @@ NON_SIMILE_WORDS = {
     "כהן", "כוהנת", "כוהן", "כאב", "כאבים", "כבד", "כבדה", "כסות", "כנף"
 }
 
+NON_SIMILE_PREFIXES = (
+    "כש",      # Temporal subordinator ("when / as")
+    "כרע",     # Roots related to kneeling / bending
+    "כתפ",     # Shoulder / shoulders
+    "כליל",    # Entirely / completely
+    "כיוו",    # Direction / contraction
+    "כוונ",    # Intention / direction
+    "כיסו",    # Covering
+    "כפול",    # Double / fold
+    "כפל",     # Multiplication / fold
+    "כלוא",    # Imprisoned / confined
+    "כוכב",    # Star
+    "כבוד",    # Honor / respect
+    "כניס",    # Entry / entrance
+    "כיפור",   # Atonement
+    "כותנ",    # Tunic
+    "כותל",    # Wall
+    "כסא",     # Chair / seat
+    "כיסא",    # Chair / seat
+)
+
 def calculate_burstiness(sentences):
     lengths = [len(s.split()) for s in sentences if len(s.strip()) > 0]
     if not lengths:
@@ -114,7 +135,11 @@ def count_similes(text):
     similes = []
     for m in raw_matches:
         word = m.split()[-1]
-        if word not in NON_SIMILE_WORDS and not any(word.startswith(w) for w in NON_SIMILE_WORDS):
+        if (
+            word not in NON_SIMILE_WORDS
+            and not any(word.startswith(w) for w in NON_SIMILE_WORDS)
+            and not any(word.startswith(p) for p in NON_SIMILE_PREFIXES)
+        ):
             similes.append(m)
     return similes
 
