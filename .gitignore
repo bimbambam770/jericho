@@ -18,3 +18,6 @@ ref/
 # Binary Build Outputs (Generated automatically by bin/release.sh)
 *.docx
 *.pdf
+
+# Local prompts
+prompt.txt

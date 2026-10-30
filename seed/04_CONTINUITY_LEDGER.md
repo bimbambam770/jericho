@@ -29,6 +29,8 @@ Revision: 2026-10-21. Governs non-graphic chronology, movement, possessions, and
 | 20 | Explicit return to dusk 29; night of the covenant | Scouts hide under flax bundles on roof; descent prepared. Rahabatu commands covenant rites with Nubian youth, El-Qanna, and Leatu. |
 | 21 | Day 30, dawn before gate opening | Aviyat ascends for morning scullery and threshold cleaning; discovers chamber aftermath; faces Rahabatu's trial. Mandrake-fueled blindfolded endurance and dual anal breach with Nubian youth and El-Qanna under Rahabatu's command; Leatu observes. Scouts lowered by linen rope before full daylight. Scarlet band remains secured to window frame. |
 | 22 | Night 30 | Asma already departed west before sunset with her own people. Clover escorts Luisa's household east during guard relief. Havatu reports after daytime verification. Siege and ultimate survival remain unresolved. |
+| 23 | Night 30 to dawn 31 | Yadidatu and Milku enter lower holding cells under pretext of medical check; lock opened by bronze key; interaction with twenty captives and woodcutters; dawn departure with secret bond established. |
+| 24 | Day 31, dawn to sunrise | Epilogue; aftermath across Jericho; wall room covenant fulfilled under trumpet blasts; survival and departure routes enacted. |
 
 # Recurring objects and access
 

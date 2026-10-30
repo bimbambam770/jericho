@@ -7,6 +7,7 @@ def build_html():
     import glob
     import re
     import json
+    import base64
 
     BASE_DIR = os.path.dirname(os.path.abspath(__file__))
     PROJECT_DIR = os.path.abspath(os.path.join(BASE_DIR, ".."))
@@ -269,13 +270,33 @@ def build_html():
     # --- HTML page template ---
     def build_page(title, carousel_html, story_html, page_nav_html, total_images, is_last_page=False):
         end_badge_html = '<div class="story-end-badge">✦ תם ונשלם ✦</div>' if is_last_page else ''
+        title_b64 = base64.b64encode(title.encode('utf-8')).decode('ascii')
+        desc_text = "סודות כנען ונפילת יריחו - הסיפור המלא, בעמודים ובתמונות"
+        desc_b64 = base64.b64encode(desc_text.encode('utf-8')).decode('ascii')
         return f"""<!DOCTYPE html>
     <html lang="he" dir="rtl">
     <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3.0, user-scalable=yes">
-    <title>{title}</title>
-    <meta name="description" content="סודות כנען ונפילת יריחו - הסיפור המלא, בעמודים ובתמונות">
+    <title data-b64="{title_b64}"></title>
+    <meta name="description" data-b64="{desc_b64}" content="">
+    <script>
+    (function() {{
+      function _d(b) {{
+        try {{
+          return new TextDecoder().decode(Uint8Array.from(atob(b), function(c) {{ return c.charCodeAt(0); }}));
+        }} catch (e) {{
+          return decodeURIComponent(escape(atob(b)));
+        }}
+      }}
+      try {{
+        var t = document.querySelector('title[data-b64]');
+        if (t) document.title = _d(t.getAttribute('data-b64'));
+        var m = document.querySelector('meta[name="description"][data-b64]');
+        if (m) m.setAttribute('content', _d(m.getAttribute('data-b64')));
+      }} catch (e) {{}}
+    }})();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700&display=swap">
