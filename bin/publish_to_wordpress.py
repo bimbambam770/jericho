@@ -119,10 +119,11 @@ def get_chapter_images(ch_num):
     return res
 
 
-def format_chapter_with_images(md_text, ch_num, media_cache):
+def format_chapter_with_images(md_text, ch_num, media_cache, prev_ch=None, next_ch=None):
     """
     Splits chapter into paragraphs and intersperses the chapter's images
     evenly throughout the prose.
+    Adds previous/next chapter navigation links at the bottom.
     """
     lines = md_text.splitlines()
     body_lines = []
@@ -211,8 +212,29 @@ def format_chapter_with_images(md_text, ch_num, media_cache):
         html_blocks.append(img_block)
         img_idx += 1
 
+    # Build Navigation Bar at the bottom
+    nav_links = []
+    if prev_ch:
+        nav_links.append(f'<a href="{prev_ch["url"]}" style="text-decoration:none;font-weight:700;color:#70131b;font-size:1.05rem;">→ {prev_ch["title"]}</a>')
+    else:
+        nav_links.append('<span></span>')
+
+    nav_links.append('<a href="https://bimbambam770.wordpress.com/" style="text-decoration:none;font-weight:700;color:#8e6b53;font-size:0.95rem;">תוכן העניינים</a>')
+
+    if next_ch:
+        nav_links.append(f'<a href="{next_ch["url"]}" style="text-decoration:none;font-weight:700;color:#70131b;font-size:1.05rem;">{next_ch["title"]} ←</a>')
+    else:
+        nav_links.append('<span></span>')
+
+    nav_html = (
+        '<div class="chapter-nav-bar" style="display:flex;justify-content:space-between;align-items:center;margin:3.5em 0 1.5em;padding:18px 10px;border-top:1px solid #ebdccb;border-bottom:1px solid #ebdccb;flex-wrap:wrap;gap:12px;">\n'
+        + "\n".join(nav_links)
+        + '\n</div>'
+    )
+    html_blocks.append(nav_html)
+
     styled_html = (
-        '<div class="story-chapter-body" dir="rtl" style="font-family: inherit; font-size: 1.15rem; line-height: 1.85; text-align: right; max-width: 800px; margin: 0 auto;">\n'
+        '<div class="story-chapter-body" dir="rtl" style="font-family: \'Noto Sans Hebrew\', system-ui, -apple-system, sans-serif; font-size: 1.15rem; line-height: 1.85; text-align: right; max-width: 800px; margin: 0 auto;">\n'
         + "\n\n".join(html_blocks)
         + "\n</div>"
     )
@@ -287,7 +309,9 @@ def publish_all_and_build_index(clean_slate=False):
         with open(filepath, "r", encoding="utf-8") as f:
             md_text = f.read()
 
-        title, html_content = format_chapter_with_images(md_text, ch_num, media_cache)
+        prev_ch = posts_map.get(ch_num - 1)
+        next_ch = posts_map.get(ch_num + 1)
+        title, html_content = format_chapter_with_images(md_text, ch_num, media_cache, prev_ch=prev_ch, next_ch=next_ch)
         full_title = f"שילוש הבשר | {title}"
 
         print(f"\n[{idx+1}/{len(story_files)}] Publishing: {full_title}")
@@ -377,7 +401,9 @@ def update_single_chapter(ch_num, status="publish"):
     with open(filepath, "r", encoding="utf-8") as f:
         md_text = f.read()
 
-    title, html_content = format_chapter_with_images(md_text, ch_num, media_cache)
+    prev_ch = posts_map.get(ch_num - 1)
+    next_ch = posts_map.get(ch_num + 1)
+    title, html_content = format_chapter_with_images(md_text, ch_num, media_cache, prev_ch=prev_ch, next_ch=next_ch)
     full_title = f"שילוש הבשר | {title}"
 
     cached_entry = posts_map.get(ch_num)

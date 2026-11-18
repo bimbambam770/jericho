@@ -29,6 +29,7 @@
 ## Autonomous Chapter Routing
 - When asked to update, inspect, or write any chapter, consult [README.md](file:///sdcard/ReadEra/Backups/Jericho/README.md) for the full mapping matrix.
 - Automatically load the target chapter from `story/`, the arc outline from `seed/03_PLOT_STRUCTURE/chapter_arcs_00_to_15.md`, character dossiers from `seed/01_CHARACTERS/`, and continuity state from `seed/04_CONTINUITY_LEDGER.md`.
+- **Synchronize README Matrix on Story Structure Changes:** Whenever a chapter is added, removed, renumbered, or reordered in `story/`, immediately update the Autonomous Chapter Routing Matrix in [README.md](file:///sdcard/ReadEra/Backups/Jericho/README.md) to keep it in sync with the canonical story files.
 
 ## Mandatory Publication Rule
 - **Always Publish After Story Updates:** Whenever any chapter file in `story/` or story text is modified, created, or polished, always run `bash bin/release.sh` from the project root at the conclusion of the task to validate all rules, synchronize `index.html`, `page*.html`, and `rahav_ritual_story.docx`, and verify the publication test suite.
