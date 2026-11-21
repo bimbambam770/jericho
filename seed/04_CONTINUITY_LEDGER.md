@@ -70,3 +70,40 @@ Rahabatu's recovery is gradual across days 15-30. Assistance, pain, fatigue, and
 Holding rooms are built on the lower service terrace, with guarded doors and finite capacity. The bath adjoins the court. The palace shares an approach lane but has its own thresholds. The residence adjoins the enclosure; it is not a chamber carved inside a massive retaining wall. The exterior window landing is separate from the water-carrier path.
 
 Clover's eastern route is internal service door, intermediate lane, then guarded city postern during relief. Asma's western caravan uses its own personnel and ordinary departure permission before the final restrictions. Neither route is opened by a universal key.
+
+# Chapter prose scorecard (pre-publication gate)
+
+Fill one block per chapter before publishing. Any unchecked box blocks release.
+Run `python3 bin/validate_rules.py` first; the automated checks cover the mechanical
+items, this list covers the judgment items.
+
+```
+Chapter: ____   POV(s): ____   Heat level (closed / steamy / explicit / hardcore): ____
+
+[ ] One POV per paragraph; no head-hopping
+[ ] Scene breaks (---) at every POV change
+[ ] Each new POV segment opens with a POV-establishing sentence
+[ ] Each POV has distinct sensory vocabulary, inner voice, and concerns
+[ ] No banned AI tells or calques
+[ ] No em dashes (—) and no consecutive markup characters
+[ ] Bursty sentence rhythm: short staccato alternating with long sensory sentences
+[ ] No sensory verb repeated within five consecutive sentences
+[ ] No two stacked intensifying adjectives on one noun
+[ ] "בבת אחת" appears at most once in the chapter
+[ ] Consent and power dynamics are explicit and intentional (not accidental)
+[ ] The intimate scene is necessary: it changes character, plot, or relationship
+[ ] Tonal consistency: the scene's voice matches the rest of the book
+[ ] Anatomical blocking is clear: who touches whom, where, in what order
+[ ] Ending is asymmetric / unresolved (no summary paragraph, no moral closure)
+
+Notes / waivers: ____
+```
+
+## Chapter 23 audit status (2026-11-21)
+
+- Automated validator: PASS (observe mode). Warnings: 42/69 scene breaks lack a
+  POV-naming first sentence; one uniform-length run; one sensory-verb repetition.
+- Judgment review: dual POV (Yadidatu / Milku) is distinct; consent/power is
+  deliberately unresolved; ending remains open (gate locked, women not free).
+- Outstanding polish: tighten POV-establishing openers after scene breaks where the
+  first sentence is descriptive rather than character-anchored.
