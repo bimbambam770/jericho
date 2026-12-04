@@ -1,5 +1,7 @@
 # Jericho Project: Master Repository Codex & AI Routing Manual
 
+> **Continuing Work:** See [PULL_AND_CONTINUE.md](PULL_AND_CONTINUE.md) for git clone, pull, branching, and `bin/release.sh` instructions.
+
 This repository contains the historical-ritual epic *סודות כנען ונפילת יריחו* (Secrets of Canaan and the Fall of Jericho), its modular narrative engine, and publishing pipeline.
 
 Revision status (2026-10-21): non-graphic continuity edits cover all 21 chapters. See [the chapter-by-chapter implementation and remaining work](seed/09_CHAPTER_REVIEWS/full_story_revision_20261021.md). POV entries are intended scene anchors, not a claim that every existing passage has been rewritten.
