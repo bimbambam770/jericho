@@ -225,8 +225,15 @@ def build_html():
 
     # --- Render chapter HTML block ---
     def render_chapter(ch_idx, ch_title, elements):
+        from datetime import datetime
+        md_files = sorted(glob.glob(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "story", "*.md")))
+        last_updated = ""
+        if ch_idx < len(md_files):
+            last_updated = datetime.fromtimestamp(os.path.getmtime(md_files[ch_idx])).strftime("%d.%m.%Y %H:%M")
         out = f'\n  <div class="chapter" id="ch{ch_idx}">\n'
         out += f'    <h2 class="chapter-title">{ch_title}</h2>\n'
+        if last_updated:
+            out += f'    <p class="chapter-updated" dir="rtl" style="text-align: center; font-size: 0.85rem; color: #B6A0A8; margin: -0.5rem 0 1.5rem;">עדכון אחרון: {last_updated}</p>\n'
         for el in elements:
             if el == "---":
                 out += '    <hr class="scene-break" aria-label="Scene break">\n'

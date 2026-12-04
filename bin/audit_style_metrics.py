@@ -131,6 +131,8 @@ def split_sentences(text):
     return sentences
 
 def count_similes(text):
+    # Strip Hebrew vowels (nikud) before extracting similes so archaic poetry/vocalized words don't misfire
+    text = re.sub(r'[֑-ֽֿ-ׂׄ-ׇ]', '', text)
     raw_matches = EXPLICIT_SIMILE_PATTERN.findall(text)
     similes = []
     for m in raw_matches:

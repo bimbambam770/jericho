@@ -13,6 +13,7 @@ import os
 import sys
 import json
 import re
+import hashlib
 import argparse
 import time
 import requests
@@ -43,6 +44,7 @@ IMAGES_DIR = os.path.join(ROOT, "images")
 TOKEN_FILE = os.path.join(ROOT, "bin", ".wp_token.json")
 MEDIA_CACHE_FILE = os.path.join(ROOT, "bin", ".wp_media_cache.json")
 POSTS_CACHE_FILE = os.path.join(ROOT, "bin", ".wp_posts_map.json")
+HASH_CACHE_FILE = os.path.join(ROOT, "bin", ".wp_publish_cache.json")
 
 SITE_DOMAIN = "bimbambam770.wordpress.com"
 API_BASE = f"https://public-api.wordpress.com/rest/v1.1/sites/{SITE_DOMAIN}"
@@ -119,6 +121,14 @@ def get_chapter_images(ch_num):
     return res
 
 
+def _build_image_block(img_url, title):
+    return (
+        f'<figure class="wp-block-image size-large story-image-card" style="margin: 2rem auto; text-align: center; background: #241814; border: 1px solid #3D2A22; border-radius: 8px; padding: 6px; overflow: hidden; box-sizing: border-box; max-width: 100%;">'
+        f'<img src="{img_url}" alt="{title}" style="width: 100%; max-width: 100%; height: auto; border-radius: 4px; display: block; margin: 0 auto;"/>'
+        f'</figure>'
+    )
+
+
 def format_chapter_with_images(md_text, ch_num, media_cache, prev_ch=None, next_ch=None):
     """
     Splits chapter into paragraphs and intersperses the chapter's images
@@ -131,6 +141,8 @@ def format_chapter_with_images(md_text, ch_num, media_cache, prev_ch=None, next_
 
     for line in lines:
         stripped = line.strip()
+        if stripped.startswith("# "):
+            continue
         if not title and stripped.startswith("## "):
             title = stripped.replace("## ", "").strip()
             continue
@@ -139,13 +151,13 @@ def format_chapter_with_images(md_text, ch_num, media_cache, prev_ch=None, next_
     raw_content = "\n".join(body_lines).strip()
 
     # Convert horizontal scene breaks --- to WordPress separator block
+    # Convert horizontal scene breaks --- to styled scene break
     raw_content = re.sub(
         r'^\s*---\s*$',
-        '<hr class="wp-block-separator has-alpha-channel-opacity"/>',
+        '<hr class="scene-break" style="width: 3.5rem; margin: 2.5rem auto; border: 0; border-top: 1px solid rgba(224, 169, 88, 0.45);"/>',
         raw_content,
         flags=re.MULTILINE
     )
-
     paragraphs = [p.strip() for p in raw_content.split("\n\n") if p.strip()]
     images = get_chapter_images(ch_num)
 
@@ -169,74 +181,83 @@ def format_chapter_with_images(md_text, ch_num, media_cache, prev_ch=None, next_
         step = 9999
 
     for i, p in enumerate(paragraphs):
-        if p.startswith("<hr"):
+        if p.startswith('<hr'):
             html_blocks.append(p)
+        elif p.startswith('### '):
+            sub_title = p[4:].strip()
+            html_blocks.append(f'<h3 style="font-family: \'Noto Sans Hebrew\', \'Rubik\', system-ui, sans-serif; font-size: clamp(1.08rem, 2vw, 1.25rem); font-weight: 700; color: #D46A52; margin: 2rem 0 1rem; text-align: right; line-height: 1.4;">{sub_title}</h3>')
+        elif p.startswith('*') and p.endswith('*') and p.count('*') == 2:
+            sound = p.strip('* ')
+            html_blocks.append(f'<p class="sound-effect" dir="rtl" style="text-align: center; color: #E27D63; font-weight: 700; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 1rem; margin: 1.75rem 0;">{sound}</p>')
         else:
-            # Highlight thoughts: «...»
+            # Warm Canaanite typographic spans
             formatted_p = re.sub(
                 r'«([^»]+)»',
-                r'<span class="story-thought" style="color: #1a5276; font-style: italic;">«\g<1>»</span>',
+                r'<span class="story-thought" style="color: #C9B6D9; font-style: italic;">«\g<1>»</span>',
                 p
             )
-            # Highlight dialogue: ”...“ (only matching curly quotes or Hebrew gershayim, avoiding ASCII quotes that corrupt HTML tag attributes)
             formatted_p = re.sub(
                 r'[\u201c\u201d״]([^\u201c\u201d״\n]+)[\u201c\u201d״]',
-                r'<span class="story-speech" style="color: #935116; font-weight: bold;">”\g<1>“</span>',
+                r'<span class="story-speech" style="color: #F0C475; font-weight: 600;">”\g<1>“</span>',
                 formatted_p
             )
-            formatted_p = formatted_p.replace("\n", "<br/>")
-            # Justify narrative prose; center short lines / isolated dialogue (<= 65 chars or single line)
-            clean_text = re.sub(r'<[^>]+>', '', formatted_p).strip()
-            align_style = "text-align: center;" if len(clean_text) <= 65 else "text-align: justify; text-align-last: center;"
-            html_blocks.append(f'<p class="wp-block-paragraph" dir="rtl" style="{align_style} margin-bottom: 1.15em;">{formatted_p}</p>')
-
+            formatted_p = re.sub(
+                r'\*([^*]+)\*',
+                r'<span class="story-sound" style="color: #E27D63; font-weight: 700; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;">\g<1></span>',
+                formatted_p
+            )
+            formatted_p = formatted_p.replace('\n', '<br/>')
+            html_blocks.append(f'<p class="wp-block-paragraph" dir="rtl" style="text-align: right; margin-bottom: 1.35em; line-height: 1.85;">{formatted_p}</p>')
         # Insert an image at intervals
         if img_idx < total_imgs and (i + 1) % step == 0 and i < total_paras - 1:
-            img_url = img_urls[img_idx]
-            img_block = (
-                f'<figure class="wp-block-image size-large" style="margin: 2em 0; text-align: center;">'
-                f'<img src="{img_url}" alt="{title}" style="max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);"/>'
-                f'</figure>'
-            )
-            html_blocks.append(img_block)
+            html_blocks.append(_build_image_block(img_urls[img_idx], title))
             img_idx += 1
 
     # If any images remain, append them before the end
     while img_idx < total_imgs:
-        img_url = img_urls[img_idx]
-        img_block = (
-            f'<figure class="wp-block-image size-large" style="margin: 2em 0; text-align: center;">'
-            f'<img src="{img_url}" alt="{title}" style="max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);"/>'
-            f'</figure>'
-        )
-        html_blocks.append(img_block)
+        html_blocks.append(_build_image_block(img_urls[img_idx], title))
         img_idx += 1
 
     # Build Navigation Bar at the bottom
     nav_links = []
     if prev_ch:
-        nav_links.append(f'<a href="{prev_ch["url"]}" style="text-decoration:none;font-weight:700;color:#70131b;font-size:1.05rem;">→ {prev_ch["title"]}</a>')
+        nav_links.append(f'<a href="{prev_ch["url"]}" style="text-decoration:none;font-weight:600;color:#E0A958;font-size:0.95rem;padding:8px 0;display:inline-block;">→ {prev_ch["title"]}</a>')
     else:
         nav_links.append('<span></span>')
 
-    nav_links.append('<a href="https://bimbambam770.wordpress.com/" style="text-decoration:none;font-weight:700;color:#8e6b53;font-size:0.95rem;">תוכן העניינים</a>')
+    nav_links.append('<a href="https://bimbambam770.wordpress.com/" style="text-decoration:none;font-weight:600;color:#F4E8D6;background:#241814;border:1px solid #3D2A22;padding:7px 15px;border-radius:6px;font-size:0.9rem;display:inline-block;">תוכן העניינים</a>')
 
     if next_ch:
-        nav_links.append(f'<a href="{next_ch["url"]}" style="text-decoration:none;font-weight:700;color:#70131b;font-size:1.05rem;">{next_ch["title"]} ←</a>')
+        nav_links.append(f'<a href="{next_ch["url"]}" style="text-decoration:none;font-weight:600;color:#E0A958;font-size:0.95rem;padding:8px 0;display:inline-block;">{next_ch["title"]} ←</a>')
     else:
         nav_links.append('<span></span>')
 
     nav_html = (
-        '<div class="chapter-nav-bar" style="display:flex;justify-content:space-between;align-items:center;margin:3.5em 0 1.5em;padding:18px 10px;border-top:1px solid #ebdccb;border-bottom:1px solid #ebdccb;flex-wrap:wrap;gap:12px;">\n'
+        '<div class="chapter-nav-bar" style="display:flex;justify-content:space-between;align-items:center;margin:3em 0 0.5em;padding:20px 0 8px;border-top:1px solid #3D2A22;flex-wrap:wrap;gap:12px;">\n'
         + "\n".join(nav_links)
         + '\n</div>'
     )
     html_blocks.append(nav_html)
 
+    import glob
+    from datetime import datetime
+    md_files = sorted(glob.glob(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "story", f"{ch_num:02d}-*.md")))
+    last_updated = datetime.fromtimestamp(os.path.getmtime(md_files[0])).strftime("%d.%m.%Y %H:%M") if md_files else ""
+    updated_html = f'<div style="font-family: \'Noto Sans Hebrew\', \'Rubik\', system-ui, sans-serif; font-size: 0.85rem; color: #A69078; margin-top: 0.35rem;">עדכון אחרון: {last_updated}</div>' if last_updated else ""
+    header_html = (
+        f'<div class="chapter-header" style="text-align: right; margin-bottom: 2.25rem; padding-bottom: 1.25rem; border-bottom: 1px solid #3D2A22;">'
+        f'<h2 style="font-family: \'Noto Sans Hebrew\', \'Rubik\', system-ui, sans-serif; font-size: clamp(1.45rem, 3vw, 1.9rem); font-weight: 700; color: #E0A958; margin: 0 0 0.4rem; line-height: 1.3;">{title}</h2>'
+        f'<span style="font-family: \'Noto Sans Hebrew\', \'Rubik\', system-ui, sans-serif; font-size: 0.9rem; color: #C4AE96;">שילוש הבשר · סודות כנען ונפילת יריחו</span>'
+        f'{updated_html}'
+        f'</div>'
+    )
+
     styled_html = (
-        '<div class="story-chapter-body" dir="rtl" style="font-family: \'Noto Sans Hebrew\', system-ui, -apple-system, sans-serif; font-size: 1.15rem; line-height: 1.85; text-align: right; max-width: 800px; margin: 0 auto;">\n'
+        '<div class="story-chapter-body alignwide" dir="rtl" lang="he" style="direction: rtl; background-color: #1A110E; color: #F4E8D6; font-family: \'Noto Sans Hebrew\', \'Rubik\', system-ui, -apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif; font-size: clamp(1.04rem, 0.96rem + 0.32vw, 1.15rem); line-height: 1.85; text-align: right; width: 100%; box-sizing: border-box; margin: 0 auto; padding: clamp(28px, 5vw, 48px) clamp(16px, 3vw, 24px);">\n'
+        '<div style="max-width: 68ch; margin: 0 auto;">\n'
+        + header_html + "\n\n"
         + "\n\n".join(html_blocks)
-        + "\n</div>"
+        + "\n</div>\n</div>"
     )
 
     return title, styled_html
@@ -288,23 +309,55 @@ def create_or_update_post(title, html_content, status="publish", post_type="post
         return None
 
 
-def publish_all_and_build_index(clean_slate=False):
+def load_hash_cache():
+    if os.path.exists(HASH_CACHE_FILE):
+        try:
+            with open(HASH_CACHE_FILE, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            return {}
+    return {}
+
+
+def save_hash_cache(cache):
+    with open(HASH_CACHE_FILE, "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False, indent=2)
+
+
+def compute_publish_hash(full_title, html_content):
+    return hashlib.sha256(f"{full_title}\n{html_content}".encode("utf-8")).hexdigest()
+
+
+def publish_all_and_build_index(clean_slate=False, changed_only=True):
     media_cache = load_media_cache()
+
+    posts_map = {}
+    if os.path.exists(POSTS_CACHE_FILE):
+        with open(POSTS_CACHE_FILE, "r", encoding="utf-8") as f:
+            for item in json.load(f):
+                posts_map[item["num"]] = item
+
+    hash_cache = load_hash_cache()
 
     if clean_slate:
         print("\n=== CLEAN SLATE REQUESTED: Deleting old posts ===")
         delete_existing_story_posts()
+        posts_map = {}
+        hash_cache = {}
+        changed_only = False
 
     story_files = sorted([
         f for f in os.listdir(STORY_DIR)
         if f.endswith(".md") and re.match(r'^\d{2}-', f)
     ])
 
-    print(f"\nPublishing {len(story_files)} chapters to {SITE_DOMAIN}...")
-    published_chapters = []
+    mode_label = "changed chapters only" if changed_only else "all chapters"
+    print(f"\nChecking {len(story_files)} chapters for WordPress publish ({mode_label}) to {SITE_DOMAIN}...")
+    published_count = 0
 
     for idx, fname in enumerate(story_files):
         ch_num = int(fname[:2])
+        ch_key = str(ch_num)
         filepath = os.path.join(STORY_DIR, fname)
         with open(filepath, "r", encoding="utf-8") as f:
             md_text = f.read()
@@ -313,51 +366,38 @@ def publish_all_and_build_index(clean_slate=False):
         next_ch = posts_map.get(ch_num + 1)
         title, html_content = format_chapter_with_images(md_text, ch_num, media_cache, prev_ch=prev_ch, next_ch=next_ch)
         full_title = f"שילוש הבשר | {title}"
+        content_hash = compute_publish_hash(full_title, html_content)
+
+        if changed_only and ch_num in posts_map and hash_cache.get(ch_key) == content_hash:
+            continue
 
         print(f"\n[{idx+1}/{len(story_files)}] Publishing: {full_title}")
-        post_res = create_or_update_post(full_title, html_content, status="publish")
+        existing_id = posts_map[ch_num]["id"] if ch_num in posts_map else None
+        post_res = create_or_update_post(full_title, html_content, status="publish", post_id=existing_id)
         if post_res:
-            published_chapters.append({
+            posts_map[ch_num] = {
                 "num": ch_num,
                 "title": title,
                 "full_title": full_title,
                 "url": post_res["URL"],
                 "id": post_res["ID"]
-            })
+            }
+            hash_cache[ch_key] = content_hash
+            published_count += 1
         time.sleep(1)
 
-    # Save mapping
-    with open(POSTS_CACHE_FILE, "w", encoding="utf-8") as f:
-        json.dump(published_chapters, f, ensure_ascii=False, indent=2)
+    if published_count > 0 or clean_slate:
+        ordered_chapters = [posts_map[k] for k in sorted(posts_map)]
+        with open(POSTS_CACHE_FILE, "w", encoding="utf-8") as f:
+            json.dump(ordered_chapters, f, ensure_ascii=False, indent=2)
+        save_hash_cache(hash_cache)
 
-    # Build Master Table of Contents / Main Index Page
-    print("\n=== Creating Main Table of Contents Index Page ===")
-    index_html_parts = [
-        '<div class="story-toc-container" dir="rtl" style="font-family: inherit; line-height: 1.8; text-align: right; max-width: 800px; margin: 0 auto;">',
-        '<p class="wp-block-paragraph" style="font-size: 1.2rem; margin-bottom: 2em;">'
-        'ברוכים הבאים לרומן ההיסטורי-ארוטי <strong>שילוש הבשר – ליל עשתורת ביריחו</strong>. '
-        'להלן ריכוז כל פרקי היצירה לפי הסדר הכרונולוגי המלא לקריאה רציפה:'
-        '</p>',
-        '<ol class="story-chapter-list" style="font-size: 1.15rem; line-height: 2.2; padding-right: 1.5em;">'
-    ]
-
-    for item in published_chapters:
-        index_html_parts.append(
-            f'<li><a href="{item["url"]}" style="text-decoration: none; font-weight: bold; color: #8b0000;">{item["title"]}</a></li>'
-        )
-
-    index_html_parts.extend([
-        '</ol>',
-        '<hr class="wp-block-separator has-alpha-channel-opacity" style="margin: 3em 0;"/>',
-        '<p class="wp-block-paragraph" style="font-size: 0.95rem; color: #666;">כל הזכויות שמורות. מיועד לקריאה מגיל 18 ומעלה בלבד.</p>',
-        '</div>'
-    ])
-
-    index_html = "\n".join(index_html_parts)
-    index_title = "שילוש הבשר – תוכן העניינים וכל הפרקים לפי הסדר"
-
-    create_or_update_post(index_title, index_html, status="publish", post_type="page")
-    print("\nAll chapters and Main Index Page published successfully!")
+        # Update Master Table of Contents / Main Index Page (Page ID 441)
+        print("\n=== Updating Master Table of Contents Index Page ===")
+        update_master_toc_page()
+        print(f"\nPublished {published_count} chapter(s) and updated Main Index Page successfully!")
+    else:
+        print("\nNo changed chapters detected; skipping WordPress publish.")
 
 
 def update_master_toc_page():
@@ -412,12 +452,26 @@ def update_single_chapter(ch_num, status="publish"):
     print(f"Updating Chapter {ch_num}: {full_title} (Target Post ID: {post_id})...")
     res = create_or_update_post(full_title, html_content, status=status, post_id=post_id)
     if res:
+        if status == "publish":
+            posts_map[ch_num] = {
+                "num": ch_num,
+                "title": title,
+                "full_title": full_title,
+                "url": res["URL"],
+                "id": res["ID"]
+            }
+            with open(POSTS_CACHE_FILE, "w", encoding="utf-8") as f:
+                json.dump([posts_map[k] for k in sorted(posts_map)], f, ensure_ascii=False, indent=2)
+            hash_cache = load_hash_cache()
+            hash_cache[str(ch_num)] = compute_publish_hash(full_title, html_content)
+            save_hash_cache(hash_cache)
         print(f"Successfully updated Chapter {ch_num} on WordPress!")
     return res
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Master Jericho Publisher")
+    parser.add_argument("--all", action="store_true", help="Publish all chapters even if unchanged")
     parser.add_argument("--clean", action="store_true", help="Delete existing posts first to start fresh")
     parser.add_argument("--chapter", type=int, help="Update a specific chapter number (e.g. --chapter 19)")
     parser.add_argument("--toc", action="store_true", help="Update only the Master Table of Contents Page")
@@ -429,4 +483,4 @@ if __name__ == "__main__":
     elif args.toc:
         update_master_toc_page()
     else:
-        publish_all_and_build_index(clean_slate=args.clean)
+        publish_all_and_build_index(clean_slate=args.clean, changed_only=not (args.all or args.clean))

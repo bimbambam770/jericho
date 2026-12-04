@@ -1,38 +1,44 @@
 import os
-import json
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
 
 def build_master_toc_html(chapters):
     rows_html = []
     for ch in chapters:
         title = ch["title"]
         url = ch["url"]
-        
-        rows_html.append(f"""    <li style="padding:12px 0;border-bottom:1px solid #ebdccb;">
-      <a href="{url}" style="font-family:'Noto Sans Hebrew',system-ui,-apple-system,sans-serif;font-size:1.22rem;font-weight:700;color:#70131b;text-decoration:none;transition:color 0.2s;" onmouseover="this.style.color='#b82937'" onmouseout="this.style.color='#70131b'">{title}</a>
+
+        rows_html.append(f"""    <li style="list-style:none;list-style-type:none;margin:0 0 8px;background:#241814;border:1px solid #3D2A22;border-radius:8px;">
+      <a href="{url}" style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 16px;font-family:'Noto Sans Hebrew','Rubik',system-ui,-apple-system,sans-serif;font-size:clamp(1rem,1.8vw,1.1rem);font-weight:600;line-height:1.5;color:#E0A958;text-decoration:none;">
+        <span>{title}</span>
+        <span aria-hidden="true" style="color:#D46A52;font-size:0.95rem;flex-shrink:0;">←</span>
+      </a>
     </li>""")
 
     list_content = "\n".join(rows_html)
+    chapter_count = len(chapters)
 
-    html_out = f"""<div class="jericho-minimal-toc" dir="rtl" style="direction:rtl;text-align:right;font-family:'Noto Sans Hebrew',system-ui,-apple-system,sans-serif;color:#2b231d;max-width:680px;margin:0 auto;padding:20px 15px;line-height:1.6;">
+    html_out = f"""<div class="jericho-ritual-toc alignwide" dir="rtl" lang="he" style="direction:rtl;text-align:right;background-color:#1A110E;color:#F4E8D6;font-family:'Noto Sans Hebrew','Rubik',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;width:100%;box-sizing:border-box;margin:0 auto;padding:clamp(28px,5vw,48px) clamp(16px,3vw,24px);line-height:1.85;">
 
-  <header style="text-align:center;padding:20px 0 25px;border-bottom:1px solid #70131b;margin-bottom:25px;">
-    <h1 style="font-family:'Noto Sans Hebrew',system-ui,-apple-system,sans-serif;font-size:2.5rem;font-weight:900;color:#70131b;margin:0 0 8px;letter-spacing:-0.5px;">שילוש הבשר</h1>
-    <p style="font-family:'Noto Sans Hebrew',system-ui,-apple-system,sans-serif;font-size:1.15rem;color:#6b5a4d;margin:0;">סודות כנען ונפילת יריחו (1350 לפנה״ס)</p>
-  </header>
+  <div style="max-width:68ch;margin:0 auto;">
+    <header style="text-align:right;padding:0 0 22px;border-bottom:1px solid #3D2A22;margin-bottom:24px;">
+      <h1 style="font-family:'Noto Sans Hebrew','Rubik',system-ui,-apple-system,sans-serif;font-size:clamp(1.85rem,3.8vw,2.5rem);font-weight:800;color:#E0A958;margin:0 0 8px;line-height:1.25;">שילוש הבשר</h1>
+      <p style="font-family:'Noto Sans Hebrew','Rubik',system-ui,-apple-system,sans-serif;font-size:clamp(0.95rem,1.8vw,1.08rem);color:#C4AE96;margin:0;line-height:1.5;">סודות כנען ונפילת יריחו (1350 לפנה״ס)</p>
+    </header>
 
-  <p style="font-family:'Noto Sans Hebrew',system-ui,-apple-system,sans-serif;font-size:1.12rem;line-height:1.75;color:#3f342d;margin:0 0 30px;text-align:center;">
-    רומן היסטורי פולחני בן 25 פרקים. ליל עשתורת, יצר קדום, ומאבקי שררה בין כוהנות המקדש לשבויים בעיר יריחו ערב בקיעת החומות.
-  </p>
+    <p style="font-family:'Noto Sans Hebrew','Rubik',system-ui,-apple-system,sans-serif;font-size:clamp(0.98rem,1.7vw,1.08rem);line-height:1.85;color:#F4E8D6;margin:0 0 28px;text-align:right;background:#241814;padding:16px 18px;border-radius:8px;border:1px solid #3D2A22;">
+      רומן היסטורי-פולחני בן {chapter_count} פרקים. ליל עשתורת, יצר קדום, ומאבקי שררה בין כוהנות המקדש לשבויים בעיר יריחו ערב בקיעת החומות.
+    </p>
 
-  <ul style="list-style:none;padding:0;margin:0 0 40px;">
+    <ul style="list-style:none;list-style-type:none;padding:0;margin:0 0 36px;">
 {list_content}
-  </ul>
+    </ul>
 
-  <footer style="text-align:center;padding:15px 0;border-top:1px solid #ebdccb;color:#a08f83;font-family:'Noto Sans Hebrew',system-ui,-apple-system,sans-serif;font-size:0.85rem;">
-    קריאה למבוגרים (18+)
-  </footer>
+    <footer style="text-align:right;padding:16px 0 4px;border-top:1px solid #3D2A22;color:#C4AE96;font-family:'Noto Sans Hebrew','Rubik',system-ui,-apple-system,sans-serif;font-size:0.88rem;line-height:1.6;">
+      קריאה למבוגרים בלבד (18+) · כל הזכויות שמורות
+    </footer>
+  </div>
 
 </div>"""
     return html_out
