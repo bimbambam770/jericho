@@ -54,6 +54,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-13: recognizes Clover near his duty post before their reunion. 14: day 25, negotiates a western departure with her own people after learning of his separate household promise. Clover surveys the route; he does not escort both parties. Her family secret stays with her. 20: caravan has left west before sunset on day 30.
+13: recognizes Clover near his duty post before their reunion. 14: day 25, negotiates a western departure with her own people after learning of his separate household promise. Clover surveys the route; he does not escort both parties. Asma discloses her family secret to Clover during their encounter. 20: caravan has left west before sunset on day 30.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

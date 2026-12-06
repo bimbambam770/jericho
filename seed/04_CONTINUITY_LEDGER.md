@@ -20,7 +20,7 @@ Revision: 2026-10-21. Governs non-graphic chronology, movement, possessions, and
 | 11 | Day 21; Rahabatu ambulatory but limited | Twenty armed palace personnel, including the two attendants, take Kamaru through separate thresholds. Guards are diverted from water-store posts. |
 | 12 | Day 22, one day after transfer | Kamaru returns with perfume and three private silver pieces; knows the rear market lane. |
 | 13 | Day 24, dawn to dusk | Luisa arrives on a cleaning errand, puzzled by the gathering and unfamiliar wagers; she notices Clover among the men. Clover receives one restricted internal key, remains subject to supervised duty. Luisa receives her agreed tenth and commits to taking husband plus seven children. Tirsatu reports. |
-| 14 | Day 25, dusk | Clover undertakes western-route reconnaissance for Asma; her personnel escort her caravan. His own escort promise to Luisa remains eastern. Asma's family secret is not disclosed. |
+| 14 | Day 25, dusk | Clover undertakes western-route reconnaissance for Asma; her personnel escort her caravan. His own escort promise to Luisa remains eastern. Asma discloses her family secret to Clover in the heat of the encounter. |
 | 15 | Day 26, dusk | Internal service door opened by Clover; separate cell bolt available during bedding work. Bear holds Clover responsible. Paninat plans retirement and departure, not a completed escape. |
 | 16 | Day 27, late afternoon | Four adult newcomers assigned to Naamatu. Temple pays seller thirty shekels of silver by weight plus ten copper pieces; clerk records future rations. |
 | 17 | Day 28, dusk to midnight | Four return to holding custody. Wolf retains prize pouch. Caravan feast starts, then is renewed on evening 29 after a transport delay. |
@@ -57,7 +57,7 @@ Revision: 2026-10-21. Governs non-graphic chronology, movement, possessions, and
 - The Bull's withdrawal of his threat does not erase Luisa's fear or establish complete trust.
 - Rumaya's agreement includes the Wolf's two companions. She must verify guard timing before supplying it; no escape has yet been completed for this group.
 - Kamaru's private name is known to the reader and himself, not automatically to Rahabatu, Ginnat, or Shadmat-Matar. Palace statements about his willingness are unverified reports.
-- Asma knows her family secret; Clover has not been told. Her western caravan and Luisa's eastern household are separate parties.
+- Asma discloses her family secret to Clover in 14. Her western caravan and Luisa's eastern household are separate parties.
 - Paninat's deception remains a breach of trust even after she identifies herself. Shipra learns about it from the Bear's account; she cannot recognize four-day-old scents as proof after intervening washing.
 - Havatu declines to recommend Rahabatu's removal on Naamatu's complaint. This is a limited judgment, not complete exoneration or guaranteed acceptance by Hazor.
 - Michaltu, Havatu's fifty-year-old scribe, is distinct from Mi-ka-ilatu, the local temple priestess. Personal fertility hopes are not narrator-certified outcomes.
