@@ -253,8 +253,8 @@ def format_chapter_with_images(md_text, ch_num, media_cache, prev_ch=None, next_
     )
 
     styled_html = (
-        '<div class="story-chapter-body alignwide" dir="rtl" lang="he" style="direction: rtl; background-color: #1A110E; color: #F4E8D6; font-family: \'Noto Sans Hebrew\', \'Rubik\', system-ui, -apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif; font-size: clamp(1.04rem, 0.96rem + 0.32vw, 1.15rem); line-height: 1.85; text-align: right; width: 100%; box-sizing: border-box; margin: 0 auto; padding: clamp(28px, 5vw, 48px) clamp(16px, 3vw, 24px);">\n'
-        '<div style="max-width: 68ch; margin: 0 auto;">\n'
+        '<div class="story-chapter-body alignfull" dir="rtl" lang="he" style="direction: rtl; background-color: #1A110E; color: #F4E8D6; font-family: \'Noto Sans Hebrew\', \'Rubik\', system-ui, -apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif; font-size: clamp(1.04rem, 0.96rem + 0.32vw, 1.15rem); line-height: 1.85; text-align: right; width: 100%; box-sizing: border-box; margin: 0 auto; padding: clamp(16px, 3vw, 32px) clamp(10px, 2.5vw, 24px);">\n'
+        '<div style="max-width: 960px; margin: 0 auto;">\n'
         + header_html + "\n\n"
         + "\n\n".join(html_blocks)
         + "\n</div>\n</div>"
