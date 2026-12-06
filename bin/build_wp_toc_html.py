@@ -19,7 +19,7 @@ def build_master_toc_html(chapters):
     list_content = "\n".join(rows_html)
     chapter_count = len(chapters)
 
-    html_out = f"""<div class="jericho-ritual-toc alignfull" dir="rtl" lang="he" style="direction:rtl;text-align:right;background-color:#1A110E;color:#F4E8D6;font-family:'Noto Sans Hebrew','Rubik',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;width:100%;box-sizing:border-box;margin:0 auto;padding:clamp(16px,3vw,32px) clamp(10px,2.5vw,24px);line-height:1.85;">
+    html_out = f"""<div class="jericho-ritual-toc alignfull" dir="rtl" lang="he" style="direction:rtl;text-align:right;background-color:#1A110E;color:#F4E8D6;font-family:'Noto Sans Hebrew','Rubik',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;width:100vw;max-width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);box-sizing:border-box;padding:clamp(16px,3vw,32px) clamp(10px,2.5vw,24px);line-height:1.85;">
 
   <div style="max-width:960px;margin:0 auto;">
     <header style="text-align:right;padding:0 0 22px;border-bottom:1px solid #3D2A22;margin-bottom:24px;">
