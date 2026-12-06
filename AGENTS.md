@@ -34,3 +34,6 @@
 ## Mandatory Publication Rule
 - **Always Publish After Story Updates:** Whenever any chapter file in `story/` or story text is modified, created, or polished, always run `bash bin/release.sh` from the project root at the conclusion of the task to validate all rules, synchronize `index.html`, `page*.html`, and `rahav_ritual_story.docx`, and verify the publication test suite.
 
+## Story Editing & Prompt Adaptation Rule
+- **Process, Never Copy Verbatim:** When given a story editing or scene-writing prompt, always extract the spirit, dramatic intent, and plot/sensory beats of the instructions and adapt them into the narrative's literary Hebrew prose and `seed/00_ENGINE_RULES.md` constraints. Never copy prompt phrasing word-for-word.
+
