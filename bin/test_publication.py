@@ -74,6 +74,13 @@ class PublicationTests(unittest.TestCase):
         self.assertRegex(block, r'position:\s*sticky')
         self.assertRegex(block, r'top:\s*0')
 
+    def test_wordpress_layout_avoids_viewport_widths(self):
+        for name in ('publish_to_wordpress.py', 'build_wp_toc_html.py'):
+            source = (ROOT / 'bin' / name).read_text(encoding='utf-8')
+            self.assertNotIn('100vw', source, name)
+            self.assertIn('alignfull', source, name)
+            self.assertIn('var(--wp--style--root--padding-left', source, name)
+
     def test_docx_chapters_and_scene_breaks(self):
         docx_path = ROOT / 'rahav_ritual_story.docx'
         raw_stream = io.BytesIO(docx_path.read_bytes())

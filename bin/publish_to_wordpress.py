@@ -207,7 +207,7 @@ def format_chapter_with_images(md_text, ch_num, media_cache, prev_ch=None, next_
                 formatted_p
             )
             formatted_p = formatted_p.replace('\n', '<br/>')
-            html_blocks.append(f'<p class="wp-block-paragraph" dir="rtl" style="text-align: right; margin-bottom: 1.35em; line-height: 1.85;">{formatted_p}</p>')
+            html_blocks.append(f'<p class="wp-block-paragraph" dir="rtl" style="text-align: right; margin-bottom: 1.35em; line-height: 1.85; overflow-wrap: break-word;">{formatted_p}</p>')
         # Insert an image at intervals
         if img_idx < total_imgs and (i + 1) % step == 0 and i < total_paras - 1:
             html_blocks.append(_build_image_block(img_urls[img_idx], title))
@@ -253,8 +253,8 @@ def format_chapter_with_images(md_text, ch_num, media_cache, prev_ch=None, next_
     )
 
     styled_html = (
-        '<div class="story-chapter-body alignfull" dir="rtl" lang="he" style="direction: rtl; background-color: #1A110E; color: #F4E8D6; font-family: \'Noto Sans Hebrew\', \'Rubik\', system-ui, -apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif; font-size: clamp(1.04rem, 0.96rem + 0.32vw, 1.15rem); line-height: 1.85; text-align: right; width: 100vw; max-width: 100vw; margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw); box-sizing: border-box; padding: clamp(16px, 3vw, 32px) clamp(10px, 2.5vw, 24px);">\n'
-        '<div style="max-width: 960px; margin: 0 auto;">\n'
+        '<div class="story-chapter-body alignfull" dir="rtl" lang="he" style="direction: rtl; background-color: #1A110E; color: #F4E8D6; font-family: \'Noto Sans Hebrew\', \'Rubik\', system-ui, -apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif; font-size: clamp(1rem, 0.94rem + 0.3vw, 1.15rem); line-height: 1.85; text-align: right; box-sizing: border-box; overflow-wrap: break-word; margin-left: calc(-1 * var(--wp--style--root--padding-left, 0px)); margin-right: calc(-1 * var(--wp--style--root--padding-right, 0px)); padding: clamp(18px, 3.4vw, 32px) clamp(16px, 4vw, 26px);">\n'
+        '<div style="max-width: 960px; width: 100%; margin: 0 auto; box-sizing: border-box;">\n'
         + header_html + "\n\n"
         + "\n\n".join(html_blocks)
         + "\n</div>\n</div>"
