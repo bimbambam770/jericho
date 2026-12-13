@@ -36,8 +36,8 @@ Revision: 2026-10-21. Governs non-graphic chronology, movement, possessions, and
 
 | Object | Transfer and current state |
 | --- | --- |
-| Scarlet linen band | Blindfold in 05; removed and saved in 06; tied to the residence window in 19; remains attached throughout 20. Rahabatu can touch its inward end. |
-| Escape rope | Thick linen rope secured to the roof beam in 19; checked under load, reaches a separate exterior earthen ledge; retrieved before dawn and stored in the room. Never hemp; never the scarlet band itself. |
+| Scarlet linen band | Blindfold in 05; removed and saved in 06; tied to the residence window in 20; remains attached through the dawn of 21. Rahabatu can touch its inward end. |
+| Escape rope | Thick linen rope secured to the roof beam in 20; checked under load, reaches a separate exterior earthen ledge; retrieved before dawn and stored in the room. Never hemp; never the scarlet band itself. |
 | Wooden drum, bronze rim | Damaged in 05; silent thereafter; Naamatu carries the broken instrument to the wall in 20. |
 | Copper collection bowl | Used during the ceremony; cleaned and returned to its niche by 20. |
 | Four contest clocks | Draining bowls, refilled between uses. Four intervals and the declared 4-1 outcome are different counts. Detailed score inconsistencies still require author review. |

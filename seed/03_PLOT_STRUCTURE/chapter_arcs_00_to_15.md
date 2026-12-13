@@ -27,7 +27,7 @@ These are non-graphic dramatic briefs. Viewpoints below are the intended scene b
 | 18: story/18-havatu-audit.md | Day 29, night | Havatu; Michaltu's private hopes require a separate viewpoint | Test Naamatu's complaint against evidence. Retain the sealed issue record, clerk's testimony, and next-day verification of ration records; report to Rahabatu on night 30. |
 | 19: story/19-nora-market.md | Market transport detail; noon | Nora | Escape a forced patriarchal marriage by pursuing whispered temple rumors; surrender total bodily control to the Bear's standing lift and the quartet's marking in the grain vault; welcomes the overseer's door challenge as a rupture of her Hebron betrothal. |
 | 20: story/20-roof-covenant.md | Return to dusk 29; ends before dawn 30 | Leatu, then separately Rahabatu and El-Qanna | Evade pursuit after five days of reconnaissance. Negotiate refuge and protection. Use a beam-anchored linen rope and a landing away from the water path; retrieve the rope, leave the scarlet signal attached. |
-| 21: story/21-epilogue.md | Day 30, late night | Distinct scenes for Rahabatu, Mi-ka-ilatu, Shipra, Rumaya, Luisa, Naamatu | Put alliances into action amid failed water deliveries. Havatu offers a limited evidentiary judgment, Asma has departed west, Luisa's household exits east, and the city remains threatened. |
+| 21: story/21-aviyat-trial.md | Day 30, dawn before gate opening | Aviyat | Prove loyalty under Rahabatu's trial after discovering the chamber aftermath. The scouts descend by linen rope behind her back, the scarlet band stays on the window frame, and the household's cover remains unproven. |
 
 # Scene preparation
 
