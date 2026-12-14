@@ -46,6 +46,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-01: attachment to Shipra develops within captivity. 13: refuses to participate and stays at the edge; do not count him among the two contestants who collapse. 15: Paninat's deception and Clover's access decision damage trust. 17-18: remains under institutional control. 19: goes into the storehouse with Nora only after she names herself, offers no disguise, and says she chooses (the opposite of chapter 15); keeps his vow to Shipra by asking only for her breath and holding to the depth she can bear. 20: describes the earlier deception to Shipra; accepts some care but remains alarmed by keys. No instant emotional recovery.
+01: attachment to Shipra develops within captivity. 13: refuses to participate and stays at the edge; do not count him among the two contestants who collapse. 15: Paninat's deception and Clover's access decision damage trust. 17-18: remains under institutional control. 19: goes into the storehouse with Nora only after she names herself, offers no disguise, and says she chooses (the opposite of chapter 15); keeps his vow to Shipra by asking only for her breath and giving her only the tip, holding the rest back. 20: describes the earlier deception to Shipra; accepts some care but remains alarmed by keys. No instant emotional recovery.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.
