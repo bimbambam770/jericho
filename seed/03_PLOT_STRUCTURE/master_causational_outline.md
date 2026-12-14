@@ -1,6 +1,8 @@
-# Master causal outline: chapters 00-21
+# Master causal outline: chapters 00-24
 
 Revision: 2026-10-21. Story files remain the source of narrative truth. The approved historical framework governs materials and geography. This outline records non-graphic dramatic causality; it does not certify unresolved passages identified in the revision review.
+
+Numbering note (2026-12-14): the numbered items below are causal steps, not story filenames. Step N does not equal `story/NN-*.md`. Where an item names a chapter, the name refers to the filename number. For per-chapter detail use `chapter_arcs_00_to_15.md`.
 
 1. Selection creates an obligation to feed and guard four retained captives. Rahabatu needs temple resources and palace restraint; Naamatu still controls practical access to the stores.
 2. Tirsatu learns to insist on a written account of withheld supplies. Her competence makes her useful to Rahabatu before their shared origin is disclosed.
@@ -17,17 +19,20 @@ Revision: 2026-10-21. Story files remain the source of narrative truth. The appr
 13. Naamatu purchases four additional adult captives. Temple money pays Mayyatu; the acquisition and continuing ration burden are recorded under Naamatu's seal.
 14. Niqqat buys guarded access and pays the Wolf's prize separately. The issue and return record links the transaction to Naamatu. A renewed caravan feast on the following evening provides cover for Havatu.
 15. Havatu compares Naamatu's complaint with the sealed transaction record and the clerk's testimony. She investigates on night 29 and verifies ration records on day 30; her report opposes removal on this complaint, without absolving Rahabatu or promising military protection.
-16. Chapter 19 deliberately returns to dusk on day 29. The scouts' earlier reconnaissance has drawn notice. Rahabatu trades refuge for protection and assists their departure before dawn on day 30.
+16. Chapter 20 deliberately returns to dusk on day 29. The scouts' earlier reconnaissance has drawn notice. Rahabatu trades refuge for protection and assists their departure before dawn on day 30.
 17. On night 30 the alliances face practical limits: water deliveries fail, Tirsatu chooses to remain with Rahabatu, Havatu has evidence but no army, Shipra encounters persistent mistrust, and Rumaya must verify the promised departure.
 18. Asma's caravan has departed west with its own personnel. Clover takes Luisa's household through the internal service door, then exploits the eastern guard change. Naamatu's political victory cannot secure the city against the approaching threat.
-19. During lower-market provisioning, the quartet's physical presence captures the attention of Nora, an affluent merchant's daughter seeking to escape a forced betrothal to an aged Hebron merchant. Their encounter in the grain storehouse allows her to surrender total bodily control to the Bear's standing lift and the quartet's markings, leaving her hoping for public exposure before an overseer's kick to the door shatters the silence.
+19. Chapter 19, concurrent with the other day-29 events. Nora, a merchant's daughter facing a forced betrothal to an aged Hebron merchant, overheard that a girl who was taken has her betrothal cancelled and her father pays compensation. She enters a grain storehouse and takes the four retained men in turn, refusing an open exit and controlling the pace while an overseer's approach tightens at each swap. When the overseer kicks the door she screams as if attacked, so that the men carry the blame and the betrothal fails without punishment to her.
+20. Chapter 22: Amat-Shalam makes her last pre-birth visit, keeping her savings and the visit hidden from her husband. Her need grows with the pregnancy; no outcome is certified.
+21. Chapter 23: Yadidatu enters the lower pens with Milku. The captives' rivalry, the unlocked door, and Milku's exposure converge as a horn is heard at dawn.
+22. Chapter 24: on the night of day 30 the wall room holds its covenant under failing water supply, Kamaru's status stays unverified hearsay, Tirsatu reveals her mark, and a horn sounds across the river before any outcome is resolved.
 
 # Fixed constraints
 
-- Keep chapters 00-21 in their existing order and retain their stable filenames.
+- Keep chapters 00-24 in their existing order and retain their stable filenames.
 - No temple key opens a city gate. Internal service passage, western caravan exit, eastern postern, and residence-window descent are distinct.
 - Kamaru's name is private. The reader's knowledge does not establish another character's knowledge.
-- The scarlet band stays attached after chapter 19. The escape rope is retrieved separately.
+- The scarlet band stays attached after chapter 20. The escape rope is retrieved separately.
 - Shortages, injuries, fear, and broken trust persist until a scene establishes a change.
 - Pregnancy remains hope or belief, not a narrator-certified outcome.
 - The final chapter ends before the siege and escape outcomes are fully resolved.

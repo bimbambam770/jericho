@@ -4,7 +4,7 @@
 
 This repository contains the historical-ritual epic *סודות כנען ונפילת יריחו* (Secrets of Canaan and the Fall of Jericho), its modular narrative engine, and publishing pipeline.
 
-Revision status (2026-10-21): non-graphic continuity edits cover all 21 chapters. See [the chapter-by-chapter implementation and remaining work](seed/09_CHAPTER_REVIEWS/full_story_revision_20261021.md). POV entries are intended scene anchors, not a claim that every existing passage has been rewritten.
+Revision status (2026-10-21): non-graphic continuity edits cover chapters 00-21; chapters 22-24 were added afterward and carry arc rows, but have not had the same continuity pass. See [the chapter-by-chapter implementation and remaining work](seed/09_CHAPTER_REVIEWS/full_story_revision_20261021.md). POV entries are intended scene anchors, not a claim that every existing passage has been rewritten.
 
 This document serves as an autonomous routing guide for AI assistants and human contributors. When a request mentions any chapter, scene, character, or revision, follow the routing protocol defined below.
 
@@ -24,7 +24,7 @@ This document serves as an autonomous routing guide for AI assistants and human 
     - `materials_technology_and_care.md`: Settled aromatics, garments, bath drainage, clocks, washing, writing, locks, and medical evidence limits.
     - `foreign_origins_and_names.md`: Upper Nubian and Aegean origins, shared language, plausible fictional routes, and literary names.
     - `background_propagation.md`: Research completion record and concrete differences still present in story prose and publication assets.
-  - `seed/03_PLOT_STRUCTURE/`: Master causational outline (`master_causational_outline.md`), per-chapter arc outlines (`chapter_arcs_00_to_15.md`), and canonical synopsis database (`chapter_synopses.json`).
+  - `seed/03_PLOT_STRUCTURE/`: Master causational outline (`master_causational_outline.md`), per-chapter arc outlines (`chapter_arcs_00_to_15.md`, filename retained for compatibility; it covers chapters 00-24), and canonical synopsis database (`chapter_synopses.json`).
   - `seed/04_CONTINUITY_LEDGER.md`: The cross-chapter state machine (injuries, bindings, clothing state, items held, timeline) and live state snapshot.
   - `seed/05_SCENE_INJECTION.md`: Scene injection payload template and Pre-Flight Inspection protocol.
   - `seed/עמק המוזרות בכתיבת LLM.txt`: Research and methodologies for defeating the textual Uncanny Valley in LLM writing (burstiness, anti-calques, anti-closure).

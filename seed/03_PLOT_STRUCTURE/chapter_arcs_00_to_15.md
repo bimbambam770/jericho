@@ -1,4 +1,4 @@
-# Chapter arcs 00-21
+# Chapter arcs 00-24
 
 Revision: 2026-10-21. The filename is retained for README and tool compatibility. Use story files as narrative source, the continuity ledger for entry and exit states, and the approved historical framework for material constraints.
 
@@ -28,6 +28,9 @@ These are non-graphic dramatic briefs. Viewpoints below are the intended scene b
 | 19: story/19-nora-market.md | Market transport detail; noon | Nora | Escape a forced patriarchal marriage by pursuing whispered temple rumors; surrender total bodily control to the Bear's standing lift and the quartet's marking in the grain vault; welcomes the overseer's door challenge as a rupture of her Hebron betrothal. |
 | 20: story/20-roof-covenant.md | Return to dusk 29; ends before dawn 30 | Leatu, then separately Rahabatu and El-Qanna | Evade pursuit after five days of reconnaissance. Negotiate refuge and protection. Use a beam-anchored linen rope and a landing away from the water path; retrieve the rope, leave the scarlet signal attached. |
 | 21: story/21-aviyat-trial.md | Day 30, dawn before gate opening | Aviyat | Prove loyalty under Rahabatu's trial after discovering the chamber aftermath. The scouts descend by linen rope behind her back, the scarlet band stays on the window frame, and the household's cover remains unproven. |
+| 22: story/22-amat-shalam-pregnancy.md | Harvest month, day; eighth month of pregnancy | Amat-Shalam | Complete a final pre-birth visit to the temple using copper saved from pottery sales, while her husband believes the child is his. Her pregnancy raises her need rather than ending it. She returns home with the visit concealed and her husband unaware; nothing certifies the child's paternity. |
+| 23: story/23-yedidatu-slave-pen.md | Night 30 into dawn 31 | Yadidatu, with Milku in her company | Enter the lower holding pens with oil, wicks, and a bronze key. Twenty captives in two rival groups, woodcutters and hill captives, are present. Yadidatu seeks her own satisfaction on her own terms; Milku, disguised as a temple boy, is exposed when her scent and pulse are noticed, and the lock is not the only barrier. The chapter closes on a horn heard through the ceiling stones as dawn approaches. |
+| 24: story/24-epilogue.md | Night of day 30 | Rahabatu; Tirsatu and Shipra in distinct scenes | Hold the wall room as water deliveries fail and the fourth jar breaks on the way. Leatu returns from the palace without Kamaru, who reportedly chose to stay with Ginnat; the report is hearsay. Tirsatu tends Rahabatu and shows her own crescent mark. The scarlet band remains tied at the window. The chapter ends on a horn across the river before any siege or escape outcome is resolved. |
 
 # Scene preparation
 
