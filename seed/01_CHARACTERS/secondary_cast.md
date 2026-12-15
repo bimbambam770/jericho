@@ -1,4 +1,4 @@
-Routing correction, 2026-10-21: use [README](../../README.md) for the current 00-20 chapter filenames and [the ledger](../04_CONTINUITY_LEDGER.md) for chronology. Older chapter references below are background notes, not current routing instructions.
+Routing correction, 2026-10-21: use [README](../../README.md) for the current 00-24 chapter filenames and [the ledger](../04_CONTINUITY_LEDGER.md) for chronology. Older chapter references below are background notes, not current routing instructions.
 
 Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING/historical_framework.md) governs materials, layout, origins, and the fictional lunar schedule. These background rules supersede conflicting legacy details below; story prose is tracked separately.
 

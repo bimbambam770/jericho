@@ -31,7 +31,8 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 ## 4. מראה, לבוש וחפצים אישיים
 - *מבנה גוף ותווי פנים:* גוף שרירי, אתלטי, דחוס ורב עוצמה; פנים גבריות חטובות ומצולקות קלות; שיער כהה ומבולגן; זיפי זקן קצרים; עיניים אפורות-כחולות קרות וחודרות.
 - *קעקועים וצלקות:* צלקות קרב ישנות על חזהו וגבו; סימני שרשראות בקרסוליו.
-- *לבוש ובדים:* מכנסי עור קצרים ורצועות פשתן כהות החובקות את שוקיו; חגורת עור רחבה.
+- *לבוש ובדים:* מכנסי עור קצרים ורצועות פשתן כהות החובקות את שוקיו; חגורת עור רחבה. בפרק 19, במשמרת פריקת השעורה בשוק, עטה אזור חלציים אדום בלבד כמו יתר אנשי המשמרת.
+- *צלקות נוספות:* צלקת חוצה את איברו, נראית בבירור כשהוא חושף עצמו בפרק 19.
 - *נשק וחפצים:* חנית ברונזה תקנית למשמרת החומה; מפתח ברונזה מוגדר לדלת שירות במתחם המקדש שקיבל מנעמת (חופש תנועה זמני); פגיון ברונזה קצר מוסתר באזור חלציו — החזקה אסורה שאינה נשק שמירה תקני (ולא חרב).
 
 ---
@@ -47,6 +48,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-08: observes Luisa and Rumaya during supervised duty. 13: receives one restricted service key, not command of the wall; promises to escort all nine members of Luisa's household. 14: undertakes reconnaissance for Asma's western caravan; her personnel provide the escort. 15: admits Paninat through the service door while a separate cell bolt is available during bedding work; the Bear holds him responsible. 17: returned to custody after the contest. 20: escorts Luisa east through an internal door and a guard-change opportunity; key does not open the city postern.
+08: observes Luisa and Rumaya during supervised duty. 13: receives one restricted service key, not command of the wall; promises to escort all nine members of Luisa's household. 14: undertakes reconnaissance for Asma's western caravan; her personnel provide the escort. 15: admits Paninat through the service door while a separate cell bolt is available during bedding work; the Bear holds him responsible. 17: returned to custody after the contest. 19: day 29 noon, lower-market grain transport detail; he counts outside, enters during the door swap, loses his count under Nora's control and finishes in her mouth. Before leaving, Zilpa initiates a brief kiss with him; he exits with her, and both stand outside with the Bull and Wolf when the overseer breaks the door. 24: escorts Luisa and her household east through an internal door and a guard-change opportunity; key does not open the city postern. The chapter 19 door outcome is not resolved in later chapters.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

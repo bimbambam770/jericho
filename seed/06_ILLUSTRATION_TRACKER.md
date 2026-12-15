@@ -1,7 +1,7 @@
 # Illustration Tracking Ledger: Scene Transcriptions & Coverage Matrix
 # קובץ: seed/06_ILLUSTRATION_TRACKER.md
 
-This document serves as the master registry for visual assets, transcribing existing illustrations in `images/`, linking them to their corresponding narrative text beats in `story/`, auditing coverage density across all 20 chapters, and identifying high-priority candidate scenes for upcoming illustration rounds.
+This document serves as the master registry for visual assets, transcribing existing illustrations in `images/`, linking them to their corresponding narrative text beats in `story/`, auditing coverage density across the canonical 25 chapters, and identifying high-priority candidate scenes for upcoming illustration rounds.
 
 ---
 
@@ -30,13 +30,15 @@ This document serves as the master registry for visual assets, transcribing exis
 | **18** | בדיקת חוות בת-אדם (Havatu's Audit) | `story/18-havatu-audit.md` | 1 | 🟡 **Sparse (Needs Somatic Encounter)** |
 | **19** | הנערה בשוק (The Girl in the Market) | `story/19-nora-market.md` | 6 | **Extensive** |
 | **20** | ברית הגג ופשתי העץ (Rooftop Covenant) | `story/20-roof-covenant.md` | 1 | **Sufficient** |
-| **21** | מבחן אביית (Aviyat's Trial) | `story/21-aviyat-trial.md` | 0 | 🟡 **Sparse (In Production)** |
-| **22** | אחרית דבר - שקיעת הבשר ביריחו (Epilogue) | `story/22-epilogue.md` | 5 | **Optimal** |
-| Total | All 23 Chapters | | 73 | 22 Illustrated / 1 Unillustrated |
+| **21** | מבחן אביית (Aviyat's Trial) | `story/21-aviyat-trial.md` | 1 | **Sufficient** |
+| **22** | אמת-שלם בהכנה ללידה (Amat-Shalam's Birth Preparation) | `story/22-amat-shalam-pregnancy.md` | 0 | 🟡 **Sparse (In Production)** |
+| **23** | הירידה אל המכלאה (Descent to the Slave Pen) | `story/23-yedidatu-slave-pen.md` | 4 | **Sufficient** |
+| **24** | אחרית דבר - שקיעת הבשר ביריחו (Epilogue) | `story/24-epilogue.md` | 5 | **Optimal** |
+| Total | All 25 Chapters | | 78 | 24 Illustrated / 1 Unillustrated |
 
 ---
 
-## 2. Comprehensive Transcription of Existing Illustrations (66 Assets)
+## 2. Comprehensive Transcription of Existing Illustrations (78 Assets)
 
 ### Chapter 00: הבחירה (The Selection) — 4 Images
 - **`ch00-0001-jericho-aerial.webp`**
@@ -190,17 +192,28 @@ This document serves as the master registry for visual assets, transcribing exis
 
 ---
 
-### Chapter 19: ברית הגג ופשתי העץ (Rooftop Covenant) — 2 Images
-- **`ch19-doorway-refuge-v2.png` & **`v3`**: Rahabatu standing at the doorway of her house on the city wall holding a strand of scarlet cord, welcoming Leatu (in leopard gown and turban) and young scout El-Qanna.
+### Chapter 19: הנערה בשוק (The Maiden in the Market) — 6 Images
+- **`ch19-01-nora-market-arrival.webp`**: Nora walking through the lower Jericho market alley in her cream linen dress with bronze disc belt, watching the crowds and stalls.
+- **`ch19-02-nora-quartet-encounter.webp`**: Nora stopping before the four retained men (the Bull, the Wolf, the Bear, and Clover) unloading grain sacks from donkeys in the alley.
+- **`ch19-03-nora-quartet-embrace.webp`**: The four retained men closing the circle around Nora outside the grain storehouse, blocking the sun.
+- **`ch19-04-cellar-standoff.webp`**: Inside the dimly lit grain storehouse, Nora stands centered in the dusty gloom before the four retained men under a piercing beam of sunlight.
+- **`ch19-05-bear-lift-suspension.webp`**: The massive bearded Bear lifts Nora from behind, holding her suspended in midair with arms locked across her waist, her head tilted back in breathless surrender under golden chiaroscuro lighting.
+- **`ch19-06-nora-bear-awakening.webp`**: Nora reclining on the golden straw bed in the storehouse, looking up with parted lips and an intense, spellbound gaze into the eyes of the towering Bear standing over her.
+- **Continuity note:** These illustrations predate the 2026-12-15 revision and do not show Zilpa. Treat her presence in the storehouse and the current chapter sequence as canonical.
+
+---
+### Chapter 20: ברית הגג ופשתי העץ (Rooftop Covenant) — 1 Image
+- **`ch20-doorway-refuge-v3.webp`**: Rahabatu standing at the doorway of her house on the city wall holding a strand of scarlet cord, welcoming Leatu (in leopard gown and turban) and young scout El-Qanna.
 
 ---
 
-### Chapter 21: מבחן אביית בלשכת רחבת (Aviyat's Trial) — 1 Image
+### Chapter 21: מבחן אביית (Aviyat's Trial) — 1 Image
 - **`ch21-01-aviyat-peeking-door.webp`**: Aviyat holding a terracotta cleaning bowl at the top of the stone stairs at dawn, leaning close and peeking through the heavy wooden door into Rahabatu's chamber.
 
 ---
 
-### Chapter 22: אחרית דבר - שקיעת הבשר (Epilogue) — 5 Images
+### Chapter 24: אחרית דבר - שקיעת הבשר ביריחו (Epilogue) — 5 Images
+*Legacy filenames retain the `ch22-` prefix.*
 - **`ch22-1101-shifra-returns-to-bear.webp`**: Shiphrah kneeling before the Bear in his cell, cradling his chest and offering quiet comfort after the ritual days.
 - **`ch22-1102-michaela-canaanite-tavern-beer.webp`**: Michaela in a white dress with leopard sash pouring dark barley beer for Canaanite soldiers in the bustling city-gate tavern.
 - **`ch22-1103-shiphrah-michaela-canaanite-pub.webp`**: Tirzah, Michaela, and Shiphrah sharing drinks, laughter, and fresh figs at a tavern low table.
@@ -209,19 +222,10 @@ This document serves as the master registry for visual assets, transcribing exis
 
 ---
 
-### Chapter 19: הנערה בשוק (The Girl in the Market) — 6 Images
-- **`ch19-01-nora-market-arrival.webp`**: Nora walking through the lower Jericho market alley in her cream linen dress with bronze disc belt, watching the crowds and stalls.
-- **`ch19-02-nora-quartet-encounter.webp`**: Nora stopping before the four temple guards unloading grain sacks from donkeys in the alley.
-- **`ch19-03-nora-quartet-embrace.webp`**: The four guards closing the circle around Nora outside the grain storage building, blocking the sun.
-- **`ch19-04-cellar-standoff.webp`**: Inside the dimly lit grain cellar, Nora stands centered in the dusty gloom surrounded by the four muscular guards under a piercing beam of sunlight.
-- **`ch19-05-bear-lift-suspension.webp`**: The massive bearded Bear lifts Nora from behind, holding her suspended in midair with arms locked across her waist, her head tilted back in breathless surrender under golden chiaroscuro lighting.
-- **`ch19-06-nora-bear-awakening.webp`**: Nora reclining on the golden straw bed in the cellar, looking up with parted lips and an intense, spellbound gaze into the eyes of the towering Bear standing over her.
-
----
 
 ## 3. Production Suite Completion
 
-The two planned illustrations for each of Chapters 03, 09, 10, 12 and 14 are complete. All 20 chapters now have illustrations. See [the completed suite catalog](08_ILLUSTRATION_SUITE_CATALOG.md) for filenames and visually checked scene descriptions. These images illustrate the selected moments; they do not imply coverage of every scene in a chapter.
+The two planned illustrations for each of Chapters 03, 09, 10, 12 and 14 are complete. See [the completed suite catalog](08_ILLUSTRATION_SUITE_CATALOG.md) for filenames and visually checked scene descriptions. These images illustrate selected moments; they do not imply coverage of every scene in a chapter.
 
 ## 4. Chapter 12: פיתויי שדמת-מטר (Shadmat-Matar's Perfume) — Current Images: 0
 - **The Gap**: The bustling, sensual perfume merchant stall in the lower bazaar where Shadmat-Matar lures a captive youth into her curtained backroom scented with myrrh and spikenard.
@@ -229,7 +233,7 @@ The two planned illustrations for each of Chapters 03, 09, 10, 12 and 14 are com
 
 ### 5. Chapter 14: סוד המאהבת מאוגרית (Asma's Secret) — Current Images: 0
 - **The Gap**: Asma (the elegant noblewoman from Ugarit) meeting Clover in a private upper chamber with Phoenician textiles and wine.
-- **Dramatic Importance**: High. Sets up the geopolitical escape network for Chapter 19.
+- **Dramatic Importance**: High. Sets up the geopolitical escape network for Chapter 20.
 
 ---
 

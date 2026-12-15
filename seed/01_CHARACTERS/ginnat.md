@@ -47,6 +47,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-11: enforces a disputed royal service order through two armed attendants and eighteen further guards; the concentration weakens other posts. Takes Kamaru through the shared lane into the eastern palace wing. 12: sends him on the perfume errand. 20: retains palace control, but guards' statements about his wishes are not reliable access to his private thoughts.
+11: enforces a disputed royal service order through two armed attendants and eighteen further guards; the concentration weakens other posts. Takes Kamaru through the shared lane into the eastern palace wing. 12: sends him on the perfume errand. 24: retains palace control, but guards' statements about his wishes are not reliable access to his private thoughts.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

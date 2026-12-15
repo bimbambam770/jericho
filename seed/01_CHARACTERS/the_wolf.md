@@ -31,7 +31,7 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 ## 4. מראה, לבוש וחפצים אישיים
 - *מבנה גוף ותווי פנים:* גוף אתלטי, דק ושרירי כשל זאב ערבות; פנים חדות, עיניים כהות רושפות, זיפי זקן מחודדים; תווי פנים צרובי חול.
 - *קעקועים וצלקות:* קעקוע שחור של זאב טורף על כתפו השמאלית; כוכב עשתורת בעל שמונה קרניים חדות ועיגול ריק במרכזו בין הטבור לערווה (חלקו מכוסה באזור החלציים); צלקות חרב ישנות על צלעותיו.
-- *לבוש ובדים:* אזור חלציים פשוט מבד צמר כהה וגס; רצועות עור שחוקות על זרועותיו.
+- *לבוש ובדים:* אזור חלציים פשוט מבד צמר כהה וגס; רצועות עור שחוקות על זרועותיו. בפרק 19, במשמרת פריקת השעורה בשוק, עטה אזור חלציים אדום בלבד.
 
 ---
 
@@ -45,6 +45,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-00-06: resists ritual control. 07: day 16, makes a conditional agreement with Rumaya witnessed by his two companions. 13: contest in the lower court. 17: wins the separate caravan prize pouch. 18: returned to his own cell for the inquiry. 20: has money and an alliance, but the group's escape has not yet happened.
+00-06: resists ritual control. 07: day 16, makes a conditional agreement with Rumaya witnessed by his two companions. 13: contest in the lower court. 17: wins the separate caravan prize pouch. 18: returned to his own cell for the inquiry. 19: day 29 noon, lower-market grain transport detail; with Nora after the Bull, taunts her and asks about Zilpa, is denied ownership, and finishes early on Nora's neck; exits with the Bull and is outside when the overseer breaks the door. 24: has money and an alliance, but the group's escape has not yet happened. The chapter 19 door outcome is not resolved in later chapters.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

@@ -50,6 +50,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-13: seen with El-Qanna during reconnaissance. 19: dusk 29, flight after five days of observing exits; cover is a merchant and her companion. Exchanges protection for refuge, then descends before dawn 30 by a secured linen rope. At the ending the three-day hiding period has only begun.
+13: seen with El-Qanna during reconnaissance. 20: dusk 29, flight after five days of observing exits; cover is a merchant and her companion. Exchanges protection for refuge. 21: descends before dawn 30 by a secured linen rope; the three-day hiding period has only begun. 24: returns from the palace without Kamaru; the guard's report is hearsay.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

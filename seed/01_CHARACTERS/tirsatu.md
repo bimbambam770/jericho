@@ -46,6 +46,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-01: obtains the withheld allocation by demanding a written record. 06: protects Rahabatu and discovers their shared mark. 13: reports money and access changes and preserves evidence. 20: chooses loyalty based on her actions as well as shared origin. The secret lasts from dawn 15 until night 30, not merely one day.
+01: obtains the withheld allocation by demanding a written record. 06: protects Rahabatu and discovers their shared mark. 13: reports money and access changes and preserves evidence. 24: chooses loyalty based on her actions as well as shared origin. The secret lasts from dawn 15 until night 30, not merely one day.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

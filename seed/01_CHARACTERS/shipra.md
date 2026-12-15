@@ -44,6 +44,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-01 and 04: care and attachment amid the temple's coercive arrangements. 13: stands near the Bear during his refusal. 20: learns of Paninat from his account, not from impossible identification of old scents after washing. Offers presence, clean cloth, and an open door while permitted; cannot promise permanent safety.
+01 and 04: care and attachment amid the temple's coercive arrangements. 13: stands near the Bear during his refusal. 24: learns of Paninat from his account, not from impossible identification of old scents after washing. Offers presence, clean cloth, and an open door while permitted; cannot promise permanent safety.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

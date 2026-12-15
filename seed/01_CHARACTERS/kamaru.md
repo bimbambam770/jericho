@@ -46,6 +46,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-00: retained separately from the three ceremonial captives. 06-07: residence and passage duties. 11: transferred through the shared lane to separate palace thresholds; counts access points and keeps his name private. 12: one day later, returns from the market with perfume, three private silver pieces, and route knowledge. 20: palace claims about willingness remain hearsay; no completed escape is asserted.
+00: retained separately from the three ceremonial captives. 06-07: residence and passage duties. 11: transferred through the shared lane to separate palace thresholds; counts access points and keeps his name private. 12: one day later, returns from the market with perfume, three private silver pieces, and route knowledge. 24: palace claims about willingness remain hearsay; no completed escape is asserted.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

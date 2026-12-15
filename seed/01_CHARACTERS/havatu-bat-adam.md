@@ -73,6 +73,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-17: observes the transaction from outside, without a viewpoint intrusion into Niqqat's scene. 18: night 29, compares Naamatu's complaint with her sealed authorization and the clerk's account. 20: night 30, after daytime ration verification, declines to recommend removal on this complaint. Does not absolve all conduct, promise Hazor's agreement, or command an army. Seal is a hematite cylinder, not a ring.
+17: observes the transaction from outside, without a viewpoint intrusion into Niqqat's scene. 18: night 29, compares Naamatu's complaint with her sealed authorization and the clerk's account. 24: night 30, after daytime ration verification, declines to recommend removal on this complaint. Does not absolve all conduct, promise Hazor's agreement, or command an army. Seal is a hematite cylinder, not a ring.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

@@ -33,6 +33,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-18: Havatu's fifty-year-old scribe and witness from Hazor; wraps and preserves transaction evidence. Personal fertility hopes remain private beliefs. 20: accompanies the report after daytime verification. Distinct from local Mi-ka-ilatu in the tavern.
+18: Havatu's fifty-year-old scribe and witness from Hazor; wraps and preserves transaction evidence. Personal fertility hopes remain private beliefs. 24: accompanies Havatu with the sealed tablets after daytime verification. Distinct from local Mi-ka-ilatu in the tavern.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

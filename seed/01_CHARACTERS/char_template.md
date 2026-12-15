@@ -44,4 +44,4 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 ## 6. Chapter continuity
 
-Use the complete 00-20 mapping in [README](../../README.md); do not invent filenames or reuse historical numbering. For each chapter in which the character appears, record entry and exit dates, viewpoint, custody and permitted movement, injuries, clothing, possessions and transfers, knowledge source, and pending obligations. Check against [the ledger](../04_CONTINUITY_LEDGER.md).
+Use the complete 00-24 mapping in [README](../../README.md); do not invent filenames or reuse historical numbering. For each chapter in which the character appears, record entry and exit dates, viewpoint, custody and permitted movement, injuries, clothing, possessions and transfers, knowledge source, and pending obligations. Check against [the ledger](../04_CONTINUITY_LEDGER.md).

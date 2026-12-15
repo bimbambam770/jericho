@@ -45,6 +45,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-01 and 06: instructs and supports Tirsatu. 07: local temple presence. 20: the local priestess at the western tavern, affected by interrupted deliveries. She is not Michaltu, the fifty-year-old scribe accompanying Havatu.
+01 and 06: instructs and supports Tirsatu. 07: local temple presence. Later canonical chapters do not enact the legacy western-tavern scene or establish a further appearance for her. She is not Michaltu, the fifty-year-old scribe accompanying Havatu.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

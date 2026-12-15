@@ -44,6 +44,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-05: divided enforcement and Rahabatu's signal inhibit intervention. 11: reports that palace guards abandoned water-store positions; avoids armed confrontation on Rahabatu's order. 13: protects the residence approach. 20: reports only what the palace guard said and acknowledges she could not question Kamaru; admits the Hazor visitors.
+05: divided enforcement and Rahabatu's signal inhibit intervention. 11: reports that palace guards abandoned water-store positions; avoids armed confrontation on Rahabatu's order. 13: protects the residence approach. Later canonical chapters do not give Labatu an independent scene; the palace report reaches Rahabatu through Leatu and a guard, and no completed escape is established.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

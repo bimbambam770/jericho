@@ -44,6 +44,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-04: seeks recognition and is distinct from Hagit's household fear. 06: carries water and linen during the assisted transfer. 13: lower-court context. 20: no independent escape or completed resolution is established.
+04: seeks recognition and is distinct from Hagit's household fear. 06: carries water and linen during the assisted transfer. 13: lower-court context. 24: no independent escape or completed resolution is established.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

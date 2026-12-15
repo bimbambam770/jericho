@@ -46,6 +46,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-13: first visible reconnaissance with Leatu. 19: remains an adult scout; helps check the beam-anchored linen rope, descends first and signals the landing. Private motives require his own scene viewpoint. The rope is retrieved separately from the attached scarlet band. His three days in hiding are not complete by chapter 20.
+13: first visible reconnaissance with Leatu. 20: remains an adult scout; helps check the beam-anchored linen rope. 21: descends first and signals the landing. Private motives require his own scene viewpoint. The rope is retrieved separately from the attached scarlet band. His three-day hiding period is not complete by chapter 24.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

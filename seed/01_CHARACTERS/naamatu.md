@@ -45,6 +45,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-00-01: controls practical access to stores despite losing senior office. 05: takes advantage of divided guards and damages the drum. 13: seeks revenue and grants only an internal service key. 16: purchases four adults with temple funds and assumes their ration burden. 17: authorizes caravan access under her seal. 18-20: her own records weaken her complaint to Hazor; ends on the wall with the broken drum.
+00-01: controls practical access to stores despite losing senior office. 05: takes advantage of divided guards and damages the drum. 13: seeks revenue and grants only an internal service key. 16: purchases four adults with temple funds and assumes their ration burden. 17: authorizes caravan access under her seal. 18 and 24: her own records weaken her complaint to Hazor; in 24 she ends on the wall with the broken drum.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

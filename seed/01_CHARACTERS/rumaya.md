@@ -44,6 +44,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-07: day 16, negotiates passage to Ziklag with the Wolf and his two companions; withholds the precise guard schedule pending verification. 08: meets Luisa in the service passage the same morning. 13: lower-court context. 20: the escape agreement remains pending. On-page verification of current guard timing remains an author-review item; do not treat it as completed.
+07: day 16, negotiates passage to Ziklag with the Wolf and his two companions; withholds the precise guard schedule pending verification. 08: meets Luisa in the service passage the same morning. 13: lower-court context. 24: the escape agreement remains pending; she has supplied wine to the Wolf's cell. On-page verification of current guard timing remains an author-review item; do not treat it as completed.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

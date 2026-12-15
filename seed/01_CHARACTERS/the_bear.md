@@ -40,12 +40,13 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 - *מול שִׁפְרָה (שפרה):* קשר של נאמנות מקודשת והצלה נפשית. שפרה טיפלה בו בחצר כבבנה; הוא שומר על כוחו עבורה בלבד ומסרב לחללו.
 - *מול נַעֲמַת (נעמת):* סירוב עיקש ופסיבי. סופג מכות ואיומים מבלי לזוז ומסרב להילחם בזירת ההימורים של פרק 12.
 - *מול רַחַבַּת (רחבת):* מתרצה רק כאשר רחבת ניגשת אליו בכבוד אמיתי ומסירה את רצועות הלחץ בחמלה כוהנית בפרק 04.
+- *מול זִלְפָּה (זלפה):* אינו נוגע בה. היא צופה בו מן הכדים ונצטווית להביט, אך יוצאת עם קלובר לפני שהוא נשאר לבדו עם נורה. אין ביניהם דיבור או מגע.
 - *מול פְּנִינַת-דָּנִאֵל (פנינת-דניאל):* שמועות בעיר מייחסות לו חיבה ונטייה טבעית לנשים מבוגרות ובשלות. כשהיא מתגנבת לתאו כשהיא מבושמת בריחותיה של שפרה (שמן טהור, חלב ורכות), הוא סבור בתחילה ששפרה שבה אליו. כשהיא משילה את בגדיה ומסתובבת מולו בהתערטלות מלאה וגאה של בת 69, ההפתעה מפנה את מקומה להתעוררות מינית עזה; הוא נענה לתשוקתה הבשלה ובועל אותה בכל פתחיה בעוצמה חסרת מעצורים שאינה נבלמת עוד.
 
 ---
 
 # Current chapter continuity
 
-01: attachment to Shipra develops within captivity. 13: refuses to participate and stays at the edge; do not count him among the two contestants who collapse. 15: Paninat's deception and Clover's access decision damage trust. 17-18: remains under institutional control. 19: goes into the storehouse with Nora only after she names herself, offers no disguise, and says she chooses (the opposite of chapter 15); keeps his vow to Shipra by asking only for her breath and giving her only the tip, holding the rest back. 20: describes the earlier deception to Shipra; accepts some care but remains alarmed by keys. No instant emotional recovery.
+01: attachment to Shipra develops within captivity. 13: refuses to participate and stays at the edge; do not count him among the two contestants who collapse. 15: Paninat's deception and Clover's access decision damage trust. 17-18: remains under institutional control. 19: goes into the storehouse with Nora only after she names herself, offers no disguise, and says she chooses (the opposite of chapter 15); Zilpa leaves with Clover before the final private encounter. He keeps his vow to Shipra by asking only for her breath and giving her only the tip, holding the rest back, and finishes on the straw away from her; he is alone with Nora when the overseer kicks the door, and the door outcome is unresolved. 24: describes the earlier deception to Shipra; accepts some care but remains alarmed by keys. No instant emotional recovery.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

@@ -47,6 +47,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-00: retains four men and needs provisioning. 02-05: public authority gives way to divided enforcement and Naamatu's takeover. 06: partial recovery; orders daily supply reports. 11: cannot prevent the palace transfer. 13: asks Tirsatu to preserve the clerk's record. 19: shelters the scouts while still physically limited. 20: receives a limited Hazor judgment; keeps the scarlet signal tied to the window.
+00: retains four men and needs provisioning. 02-05: public authority gives way to divided enforcement and Naamatu's takeover. 06: partial recovery; orders daily supply reports. 11: cannot prevent the palace transfer. 13: asks Tirsatu to preserve the clerk's record. 20: shelters the scouts while still physically limited. 21: conducts Aviyat's trial as the scouts descend. 24: receives a limited Hazor judgment; keeps the scarlet signal tied to the window.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.

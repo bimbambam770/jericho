@@ -1,5 +1,7 @@
 # Full-story revision: 2026-10-21
 
+> Historical snapshot: this pass covered the then-current 21-chapter order. In the current 25-chapter order, old chapters 19-20 are current chapters 20-21; current chapters 22-24 were added later. Chapter 19 (Nora) was revised separately on 2026-12-15. The chapter numbers and counts below are retained as historical record and are not current routing.
+
 ## Scope and recovery point
 
 The pre-edit working tree was saved in commit `92eb1f1`, also retained on branch `backup/pre-story-revision-20261021`. This includes the user's pre-existing changes. The revision preserves all 21 canonical chapter filenames and their reading order.

@@ -31,7 +31,7 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 ## 4. מראה, לבוש וחפצים אישיים
 - *מבנה גוף ותווי פנים:* גבר ענק ממדים, רחב כתפיים, בעל מסת שריר אדירה וחזה רחב כחבית; זקן כהה קצר; פנים רחבות ומיוסרות.
 - *קעקועים וצלקות:* קעקוע שחור של ראש שור מקרין על כתפו השמאלית; כוכב עשתורת בעל שמונה קרניים חדות ועיגול ריק במרכזו בין הטבור לערווה (חלקו מכוסה באזור החלציים); צלקות כוויות ושריטות קרב על חזהו.
-- *לבוש ובדים:* אזור חלציים מפשתן עבה וכהה; רצועות עור סביב פרקי הידיים.
+- *לבוש ובדים:* אזור חלציים מפשתן עבה וכהה; רצועות עור סביב פרקי הידיים. בפרק 19, במשמרת פריקת השעורה בשוק, עטה אזור חלציים אדום בלבד.
 
 ---
 
@@ -44,6 +44,6 @@ Historical background, 2026-09-30: [the completed framework](../02_WORLD_SETTING
 
 # Current chapter continuity
 
-00-06: selected, prepared, injured and exhausted by the ceremony. 08: day 16, withdraws the earlier threat; speaks about his wife instead of giving Luisa access to his thoughts. 10 and 13: remains under temple custody. 17-18: temporary transfers and return to the holding rooms. 20: still confined; his kindness does not establish that he escaped or recovered fully.
+00-06: selected, prepared, injured and exhausted by the ceremony. 08: day 16, withdraws the earlier threat; speaks about his wife instead of giving Luisa access to his thoughts. 10 and 13: remains under temple custody. 17-18: temporary transfers and return to the holding rooms. 19: day 29 noon, lower-market grain transport detail; at Nora's request he is the first to take her, finishes on her chest, exits with the Wolf, and is outside when the overseer breaks the door. The chapter 19 door outcome is not resolved in later chapters; his kindness does not establish that he escaped or recovered fully.
 
 Use [the ledger](../04_CONTINUITY_LEDGER.md) for dates, access, and object state. These revised continuity statements supersede conflicting earlier descriptions in this dossier.
